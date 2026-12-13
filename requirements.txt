@@ -1,0 +1,20 @@
+# Data preparation (P1)
+pandas
+requests
+sentencepiece
+protobuf
+huggingface_hub
+matplotlib
+
+# Models (P2, P3) - run on a Colab T4 GPU
+transformers>=4.51
+accelerate
+torch
+bitsandbytes  # only if Gemma needs 4-bit loading
+
+# Evaluation (P4)
+rouge-score
+bert-score
+
+# Demo app (P4)
+gradio

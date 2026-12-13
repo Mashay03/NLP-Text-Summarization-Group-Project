@@ -1,0 +1,18 @@
+# Raw XL-Sum archives (re-downloaded by src/prepare_data.py)
+data/raw/
+
+# Zipped outputs
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets - never commit tokens
+.env
+*token*
+
+# OS
+.DS_Store
+Thumbs.db
