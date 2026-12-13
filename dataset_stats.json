@@ -1,0 +1,64 @@
+{
+  "seed": 42,
+  "sample_size": 200,
+  "languages": {
+    "en": {
+      "filter_log": {
+        "official_test_rows": 11535,
+        "after_drop_empty": 11535,
+        "after_drop_duplicates": 11535,
+        "after_word_filter_100_700": 9604,
+        "after_token_filter_le_512": 5115
+      },
+      "filtered_pool_stats": {
+        "n": 5115,
+        "doc_words_mean": 232.8,
+        "doc_words_median": 239.0,
+        "summary_words_mean": 20.4,
+        "summary_words_median": 20.0,
+        "compression_ratio": 11.8,
+        "novel_unigram_pct": 44.7,
+        "novel_bigram_pct": 87.1
+      },
+      "sample_stats": {
+        "n": 200,
+        "doc_words_mean": 238.2,
+        "doc_words_median": 246.0,
+        "summary_words_mean": 20.5,
+        "summary_words_median": 20.0,
+        "compression_ratio": 12.0,
+        "novel_unigram_pct": 45.0,
+        "novel_bigram_pct": 87.8
+      }
+    },
+    "id": {
+      "filter_log": {
+        "official_test_rows": 4780,
+        "after_drop_empty": 4780,
+        "after_drop_duplicates": 4780,
+        "after_word_filter_100_700": 4183,
+        "after_token_filter_le_512": 2672
+      },
+      "filtered_pool_stats": {
+        "n": 2672,
+        "doc_words_mean": 194.4,
+        "doc_words_median": 189.0,
+        "summary_words_mean": 20.2,
+        "summary_words_median": 20.0,
+        "compression_ratio": 10.0,
+        "novel_unigram_pct": 44.9,
+        "novel_bigram_pct": 83.8
+      },
+      "sample_stats": {
+        "n": 200,
+        "doc_words_mean": 192.9,
+        "doc_words_median": 188.5,
+        "summary_words_mean": 19.4,
+        "summary_words_median": 19.0,
+        "compression_ratio": 10.4,
+        "novel_unigram_pct": 44.5,
+        "novel_bigram_pct": 84.8
+      }
+    }
+  }
+}
