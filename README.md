@@ -14,8 +14,6 @@ We compare two instruction-tuned large language models, **Qwen3-4B-Instruct-2507
 | P3 | _name_ | Gemma 3 4B (+ Lead-1 baseline), Ch 3 (Gemma), Ch 4 |
 | P4 | _name_ | Evaluation, demo app, Ch 6 |
 
-**New to the project? Start with the [Team Guide](docs/TEAM_GUIDE.md)**: step-by-step instructions and starter code for P2, P3 and P4.
-
 ## Models
 
 | Role | Model | Hugging Face ID | Size | Architecture | Approach |
@@ -46,7 +44,6 @@ xlsum-summarisation/
 │   ├── baseline_lead1.py    # P3: Lead-1 baseline
 │   └── evaluate.py          # P4: ROUGE, BERTScore, timing tables
 ├── app/app.py               # P4: Gradio demo
-├── docs/TEAM_GUIDE.md       # step-by-step guide for P2, P3, P4
 ├── notebooks/               # one Colab notebook per member
 ├── results/                 # model outputs and metric tables
 ├── requirements.txt
