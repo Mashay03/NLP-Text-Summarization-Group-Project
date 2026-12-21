@@ -1,0 +1,14 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "lang": "id",
+  "shots": 0,
+  "gpu": "Tesla T4",
+  "peak_gpu_mem_gb": 8.42,
+  "model_load_s": 40.0,
+  "mean_input_tokens": 451.8,
+  "settings": {
+    "max_new_tokens": 64,
+    "do_sample": false,
+    "dtype": "bfloat16"
+  }
+}

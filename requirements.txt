@@ -1,7 +1,7 @@
 # Data preparation (P1)
 pandas
 requests
-sentencepiece
+sentencepiece<0.2.2  # newer builds need protobuf 7, Colab ships 6
 protobuf
 huggingface_hub
 matplotlib

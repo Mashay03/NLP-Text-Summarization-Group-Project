@@ -1,0 +1,201 @@
+sample_id,generated_summary,inference_time_s,output_tokens
+en_000,"A flood forced the Dahl Museum in Great Missenden to close for repairs, with full reopening planned for 20 October.",5.3333,26
+en_001,"Tigers are now breeding in Sathyamangalam forest, a significant rise from a decade ago when sightings were rare.",6.3491,26
+en_002,"The Wellington Monument is being restored with public donations, offering visitors hand-sized stone pieces as mementos.",5.9677,22
+en_003,Fareham's new live entertainment venue project has been paused due to pandemic impacts on the arts sector.,5.0072,22
+en_004,A new play park in Worcester commemorates the 1651 Battle of Worcester with historical features and events marking its 360th anniversary.,5.495,32
+en_005,"Typhoon Nivar weakened after hitting Tamil Nadu, causing floods, power outages, and evacuations before essential services were restored.",5.2936,27
+en_006,"The GSAB biosphere receives £1.9m to boost jobs, sustainability, and environmental collaboration in South Scotland.",5.939,25
+en_007,"Six absurd art entries, including a pole and a shoe with a compass, compete for the infamous Turnip Prize in Somerset.",4.4316,26
+en_008,"Telford faces allegations of up to 1,000 historic child abuse cases, mostly involving girls aged 12–15, prompting a council inquiry and police training.",5.8821,39
+en_009,"Northern will introduce 98 new trains, starting on Windermere and Barrow lines, to restore passenger confidence and improve services.",5.1448,28
+en_010,The Guernsey Social Investment Fund seeks to support local charities with grants focused on community needs and financial sustainability.,4.2325,23
+en_011,"A new investigation into the death of Seni Lewis, a 23-year-old man who died after prolonged police restraint, has been launched following claims of potential criminal misconduct.",6.2431,36
+en_012,Newcastle councils are scaling back proposed pollution charges after public backlash and concerns over impact on low-income drivers.,5.44,22
+en_013,"Puerto Rico's former world boxing champion Camacho died from a drive-by shooting in San Juan, leaving behind a legacy of fame and controversy.",6.0515,30
+en_014,"Northern Ireland's high corporation tax is hindering investment, prompting calls for reduction to boost economic growth.",5.193,21
+en_015,"The US president's planned visit to Ireland has been cancelled due to scheduling issues, despite earlier announcements.",5.2923,21
+en_016,"A leopard was tranquilised at a Delhi factory after being spotted on CCTV, prompting a large rescue operation and hospitalisation for safety.",5.7709,27
+en_017,Middlesbrough Council mistakenly listed the beautifully restored Market Tavern as a derelict site for redevelopment.,5.0907,22
+en_018,"S4C's funding changes have sparked criticism, with MPs urging protection of its licence fee support amid claims of a 93% cut since 2010.",6.0055,36
+en_019,North Yorkshire Police apologised for failing to intervene at a June gathering that left the Stray littered with hazardous waste and balloons.,5.9122,27
+en_020,"A campaigner highlights the life-threatening lack of British Sign Language interpreters for the deaf community, demanding government action.",5.5121,24
+en_021,"Oxfordshire council paid £100k in pothole damage claims, with the B4526 worst-hit, amid funding challenges for road repairs.",6.4602,35
+en_022,"A man attacked two cousins in east London with acid, causing severe burns; no arrests have been made, and acid attacks in the UK are on the rise.",6.8475,33
+en_023,"Sainsbury's Easterside branch faces criticism for lack of mask enforcement, despite posted guidelines and public health concerns.",5.39,25
+en_024,"A BBC picture editor reflects on leaving Television Centre for its new central London home, sharing nostalgic memories of the historic site.",5.1172,25
+en_025,"Sri Lanka treats Bermuda match as a challenge, not an easy win, with no special plan and focus on their usual tactics.",4.9148,27
+en_026,UK and Argentina agree to DNA testing of graves to identify fallen soldiers from the 1982 Falklands conflict.,5.3596,25
+en_027,Beef cattle market optimism surges amid strong export demand and rising farm incomes in Northern Ireland.,5.1184,20
+en_028,"A former RAF technician became the millionth visitor to the National Memorial Arboretum, marking its growing significance.",4.6287,23
+en_029,Stephen Crabb urges north Wales business leaders to drive economic growth through infrastructure and stronger ties with Cardiff and the UK government.,5.4194,25
+en_030,"Northern Ireland's minimum wage rise could boost pay for thousands but risk closing businesses and costing 2,000–4,000 jobs by 2020.",6.8197,38
+en_031,Newark aims to turn historic Magnus buildings into a 17th-century war museum with £3.5m HLF funding bid.,5.1227,29
+en_032,"Take That's Gary Barlow is revamping the Children In Need single with grime artists for a more urban, meaningful track.",5.8911,27
+en_033,"A bridge in South Wigston will close for seven weeks for waterproof treatment, disrupting traffic and risking lost local trade.",4.4983,24
+en_034,"A British man found in a shed for 40 years has been assessed, amid arrests over suspected modern slavery offences.",5.5562,25
+en_035,"Ireland ends its emergency bank guarantee, marking recovery from the 2008 financial crisis.",5.4631,21
+en_036,"A woman convicted of killing her husband claims coercive control, prompting calls to review her conviction under new UK laws.",5.0994,24
+en_037,"A fake scarcity panic over Marmite post-Brexit has sparked viral hashtags and jokes, with some auctioning the spread as a rare item.",5.5806,31
+en_038,Guernsey's beaches face water quality concerns due to reduced testing and pollution from runoff and sewage.,5.5127,21
+en_039,"Sandra Bland, a Black woman, died in custody after a traffic stop; her family disputes the suicide claim, and mourners express solidarity and outrage.",5.6408,33
+en_040,Toho is reviving the Godzilla franchise with a 2016 film aiming to reclaim global attention and represent Japan ahead of the 2020 Olympics.,6.5156,35
+en_041,Harry Potter films win Bafta award for showcasing British craft and technical excellence.,4.6324,17
+en_042,"A man sentenced to 12 years for grooming and sexually assaulting young girls at his shop, with an additional four-year protection order.",5.66,28
+en_043,"Floods and droughts have severely impacted Somerset Levels, prompting a joint review to restore balance for farming, wildlife, and communities.",5.5152,28
+en_044,Child care centres in the area face major service cuts and closures due to budget constraints and rising demand.,4.9009,21
+en_045,"Police Scotland has provided additional funding to support Scotland's 27 mountain rescue teams, recognizing their vital role in outdoor emergencies.",5.6172,26
+en_046,Rupert Stadler faces charges for knowing about and allowing sale of diesel cars with emissions-cheating software.,5.6531,23
+en_047,"A feasibility study is underway to assess a potential third bridge between Godmanchester and Huntingdon, balancing congestion relief with environmental concerns.",5.6246,27
+en_048,"Mr Natzler, a long-serving assistant, has been appointed as acting Clerk after controversy over the initial choice.",5.3463,24
+en_049,"Dundee sees a record number of new businesses due to a £1bn waterfront regeneration, despite a 10% rise in closures.",5.1561,30
+en_050,"Neolithic crannogs in the Western Isles date back to 3640–3360 BC, predating Stonehenge and challenging previous beliefs about their origins.",6.4222,38
+en_051,"London exceeded NO2 limits 18 times this year, prompting calls for stronger clean air policies despite a windier start reducing pollution spikes.",5.7809,29
+en_052,"WHSmith admitted a systems error sent customer details to others, sparking anger despite no breach of payment or passwords.",4.7749,23
+en_053,"A 20-year-old man died after being stabbed in Batley; four men are arrested, including one in murder custody, as police seek witnesses.",6.0573,32
+en_054,"Andrew RT Davies defended his absence from the BBC Wales debate, praising Alun Cairns and denying claims of personal reluctance or political rivalry.",5.7037,28
+en_055,"Morrisons staff sue the supermarket over a 2013 data leak caused by an auditor, claiming failure to protect employee details.",4.7784,29
+en_056,Edinburgh Airport will resurface its main runway over three weekends to handle increased traffic and aircraft loads.,4.9609,21
+en_057,"Children protested against the closure of their library, urging community value to be recognized amid Essex's library consolidation plans.",4.9864,23
+en_058,Michelle Gildernew secures £4m savings and boosts herring quota in Irish Sea fisheries deal.,4.304,22
+en_059,"The utility cut costs and improved water service after severe snowfalls, despite lower profits due to higher taxes.",4.8973,22
+en_060,"A new river crossing and waterfront development will create 2,300 jobs and boost the local economy by £867m.",5.6682,29
+en_061,"A South Yorkshire police officer, PC Dave Fields, died in a collision while responding to an incident, leaving his family and colleagues devastated.",5.8362,28
+en_062,"A new rail station near Coventry's Ricoh Arena will improve access and reduce traffic, with government support for the £18.8m project.",5.2945,32
+en_063,"Northern Ireland's economy grew by 1.0%, slightly outpacing the UK average and beating other regions.",4.178,24
+en_064,"A new production of Leonie Orton's play ""What the Butler Saw"" opens at the Curve Theatre, celebrating its 50th anniversary and highlighting its enduring impact on British theatre.",6.0458,39
+en_065,"Aberaeron writer Jon Jones won the £15,000 short story prize for a gripping, life-affirming tale praised by judges.",5.045,33
+en_066,"Madagascar 3 earns $60.4M in US box office, outperforming its predecessor but behind Prometheus and The Avengers.",5.4159,29
+en_067,"Busted faced criticism for using foul language at a family concert in Blackpool, prompting calls for stricter audience conduct rules.",5.1314,25
+en_068,"Two children's books won the funniest book prize, with ""Cats Ahoy!"" and ""The Brilliant World of Tom Gates"" praised for their humor and creativity.",5.776,35
+en_069,Hatchet Pond in the New Forest faces pollution threats; toilets and car park will be removed to protect rare wetland plants and wildlife.,5.3444,28
+en_070,"Kwasi Kwarteng criticises Rachel Reeves for not acknowledging parental leave as a break, calling it out of touch with real-life motherhood.",5.754,31
+en_071,"A wealthy Norwegian magnate is suspected of murdering his wife, with police dismissing ransom claims as a cover-up.",4.7166,23
+en_072,"Archaeologists resume digging at a 1940 Spitfire crash site, finding human remains and aircraft parts after gaining coroner's permission.",6.1638,31
+en_073,Singapore-Kuala Lumpur is the world's busiest international route outside Asia with 84 flights daily.,4.9044,21
+en_074,"A Moorish gecko, Ernie, traveled 5,500 miles in a box of melons before being taken to a shelter in Portrush.",5.3327,34
+en_075,"Vice President Biden's joke about St Patrick's Day being ""orange"" drew criticism from the DUP for being a slur on Protestants.",5.7832,29
+en_076,"A rare white motorcycle, donated to Catholic missions, is being auctioned to fund an orphanage, school, and shelter in Uganda.",5.5874,28
+en_077,Stefan Stocker is stepping down as Takata CEO amid recalls and criticism over slow response to defective airbag risks.,4.5414,26
+en_078,"Tynwald's 2020 ceremony will be scaled back due to pandemic, with no crowds or petitions in person.",5.7147,27
+en_079,"UK consumers show slight optimism amid rising wages and lower inflation, but confidence may drop ahead of the Brexit deadline.",5.265,23
+en_080,"Zootopia becomes fourth animated film to hit $1bn, while other films see mixed box office results.",5.3123,23
+en_081,"A Canadian sniper reportedly made the longest confirmed kill, hitting a target from over 1,000 metres during a Daesh attack.",5.6413,29
+en_082,"Eight men face three-year bans and restrictions after violent disputes in Walsall, with courts imposing injunctions to curb anti-social behaviour.",5.6686,28
+en_083,"Michelle Hart, a beloved cardiology ward staff member, died after 20 years of dedicated service at Royal Derby Hospital.",5.2866,26
+en_084,Two suspected migrants were rescued off Kent after being at sea for seven hours and handed to immigration officials for questioning.,4.9505,23
+en_085,"Merthyr Tydfil plans to create a new trust to manage parks, libraries and leisure centres, aiming for savings and better funding.",5.6108,29
+en_086,"Lotte officials, including a 93-year-old founder and current chairman, face tax evasion and embezzlement charges in a major chaebol scandal.",6.1434,34
+en_087,"Dundee will retain its London flight with £2.85m government funding, securing its status as a key economic hub.",5.3352,28
+en_088,"Raul Castro honors Fidel's legacy, marking the anniversary of Cuba's revolution with a peaceful transition to a new generation of socialist leaders.",6.0669,29
+en_089,"Cardiff's prison-run The Clink restaurant ranked 10th in UK fine dining, helping inmates gain skills and reduce reoffending.",5.1025,30
+en_090,"A multimedia art installation documents two Scottish journeys through stormy seas and canal routes, opening at Strathclyde University in August.",4.9328,27
+en_091,"Finland's political campaigns stop free coffee giveaways after local sellers complain, opting instead for juice, sweets or traditional snacks.",5.4909,25
+en_092,A charity led by Robbie Coltrane is restoring the historic TS Queen Mary for a permanent berth in Glasgow as an entertainment and education centre.,5.423,29
+en_093,"A Norfolk councillor admitted using a false signature on his election nomination paper and was fined £3,300.",5.3408,24
+en_094,A man has been remanded in connection with the disappearance and alleged murder of an Irish woman last seen at a supermarket.,5.1485,25
+en_095,A giant neon number estimating Earth's population opens at the Bowes Museum as part of Gavin Turk's exhibition.,5.3516,23
+en_096,A large Anglo-Saxon coin hoard discovered in Buckinghamshire is awaiting valuation and faces a local appeal to fund its purchase by the Bucks County Museum.,6.2161,31
+en_097,"SABMiller's brands are being sold to Anheuser-Busch InBev in a £70bn takeover, expanding AB InBev's global beer portfolio.",5.5814,36
+en_098,"Cuba accepts EU negotiation invitation to boost trade, linking progress to human rights and ending unilateral policies.",4.945,21
+en_099,A court hears whether to withdraw life support from a brain-injured ex-police officer in a case involving his family and medical teams.,5.8977,28
+en_100,"Global markets rebounded after China cuts interest rates, boosting Europe but sparking concerns over China's slowdown and potential UK rate hike delays.",5.5494,27
+en_101,"Reading Borough Council will build 116 sustainable homes and expand care services across four sites, investing £44m to address housing and care shortages.",5.9979,32
+en_102,"Farmer David Smale is reviving centuries-old saffron farming in Essex, producing a rare, high-value spice in demand despite its labour-intensive harvest.",5.6357,33
+en_103,"Kengo Kuma's acclaimed Dundee museum, featuring restored Scottish design, opens in September after years of construction and community acceptance.",5.2806,27
+en_104,"Kim Fawcett claims Ellesmere College failed to protect her from abuse by a stepfather, leading her to sue the school.",6.1982,29
+en_105,"Rees-Mogg argues the UK and Ireland will keep the border open, claiming no need for physical presence to understand Brexit's impact.",5.0339,28
+en_106,"West Midlands Police continue investigating the 2018 murder of 15-year-old Keelan Wilson, with no charges yet filed despite six arrests.",6.0313,32
+en_107,Over 100 migrants on a hijacked ship face uncertainty as Malta blocks entry and Italy blames EU patrols for bringing migrants to its shores.,5.7845,30
+en_108,"Sri Lanka's government and LTTE clash over control of Muttur, with both sides making conflicting claims and humanitarian aid arriving.",5.7019,28
+en_109,"North East Lincolnshire faces waste collection delays due to a backlog, with staff redirected to clear missed bins and extended services in place.",5.5748,27
+en_110,"Belfast International Airport will reduce security lanes to fix long queues, apologising for past delays caused by staffing shortages.",4.7836,24
+en_111,"Scotland faces widespread flooding and strong winds due to Storm Bella, with nine flood warnings and a yellow weather alert in place until Boxing Day.",4.8783,28
+en_112,"Christopher Alder's body was found in a mortuary 13 years after his death, sparking calls for justice and a public inquiry into police misconduct.",6.3016,32
+en_113,"Former president Saca faces fraud and money laundering charges, joining two other former leaders under investigation for corruption.",4.4219,22
+en_114,Shropshire plans to permanently close rural birthing units after low usage and high reliance on urban hospitals.,5.0181,22
+en_115,A three-year-old's anti-litter campaign has inspired residents to join a community clean-up after her family's social media post.,5.2572,27
+en_116,Lloyds reports stronger profits and improved balance sheet after resolving PPI claims and recovering from past issues.,5.6165,22
+en_117,"A man arrested on a plane in New Mexico faces charges after allegedly groping a passenger, prompting renewed scrutiny of Trump's past remarks on women.",6.2114,30
+en_118,Salisbury will decontaminate nine sites after a Novichok nerve agent attack on Sergei and Yulia Skripal.,5.3056,27
+en_119,"Arfon Jones advocates for a heroin treatment scheme in north Wales to address drug addiction and save lives, amid rising drug-related deaths.",5.8586,27
+en_120,Gillian Anderson plays supermodel Jean Shrimpton in a BBC Four film exploring her iconic 1962 meeting with photographer David Bailey.,5.1649,30
+en_121,"Diageo's sales and profits dropped due to weak performance in Asia and emerging markets, despite growth in North America and strong single malt Scotch sales.",5.9029,31
+en_122,Hospital staff in West Yorkshire have won extended pay protection after nine days of walkouts over job re-grading plans.,5.0988,24
+en_123,"Poole Council faces an £8.4m budget shortfall due to funding cuts and rising service demands, threatening frontline services and prompting public consultation.",5.1761,30
+en_124,"The UK government has dropped plans to early release prisoners, citing reduced prison pressure due to easing coronavirus cases.",5.5879,22
+en_125,"An artist has set up hidden cameras in the Forest of Dean to document wild boars, aiming to spark public debate on their reintroduction.",5.6988,29
+en_126,"RMT members will strike on Christmas Eve over Scott Lewis's dismissal, demanding his reinstatement as a ticket examiner.",5.1124,24
+en_127,"Total's Culzean gas field, discovered in 2008, will meet 5% of UK gas needs and is delivered ahead of schedule and under budget.",6.615,36
+en_128,"Dame Monica Mason, a legendary Royal Ballet dancer, is retiring after 54 years, with the Olivier Awards honoring her and other arts icons.",6.1516,31
+en_129,A missing corn snake was safely returned to its owner after police officers caught and transported it from a street in Suffolk.,5.4867,24
+en_130,Plaid Cymru aims to grow its influence in Wales by learning from Scotland's SNP success.,4.5726,21
+en_131,"A £2.5m landslip recovery project in Rhondda Cynon Taff will remove 60,000 tonnes of spoil and improve safety, reducing road disruption and pollution.",6.2854,42
+en_132,The National Trust seeks a second full-time shepherd to manage Welsh mountain sheep and support conservation on Snowdon's foothills.,5.2014,25
+en_133,"A severe storm caused widespread power outages, travel disruptions, and injuries across eastern England.",4.7512,19
+en_134,"A Plymouth cafe received a £200 fine for allowing customers inside during lockdown, sparking local debate over safety and business survival.",5.864,27
+en_135,"MPs debate HS2's cost and environmental impact, with some calling for a review and pause amid growing criticism.",5.4567,24
+en_136,"Adele launches her '21' album and UK tour, with dates starting 14 April and new music released on 16 January.",5.8617,32
+en_137,"China removed Su Rong, a top party official, from his post amid a wider anti-corruption drive.",4.3815,23
+en_138,"A Viking sunstone crystal may have helped navigate on cloudy days, predating the magnetic compass by centuries.",5.2869,22
+en_139,"Natasha Lambert, a young disabled sailor, has won a BEM for her achievements in adaptive sailing and charity work.",4.8111,25
+en_140,"Royal Mail and the CWU face ongoing pay and pension disputes, with strikes possible if negotiations fail despite ongoing talks and mediation.",6.0525,26
+en_141,A man convicted of murdering his former partner in Norwich has sparked outrage over prison's decision to delay his court appearance.,5.0883,24
+en_142,"A 16-year-old boy died in a stabbing during a brawl in Leicester, leading to a court sentence and a memorial gig raising funds for his family.",5.6424,33
+en_143,"Flooding in Calderdale has led to theft charges, with a 40-year-old man and two others arrested amid Christmas-related distress.",5.2025,29
+en_144,Tourists arrested in Siem Reap for allegedly imitating sex acts in a party face up to a year in prison amid cultural clashes.,5.6903,29
+en_145,"A rural youth moped scheme in Somerset faces funding cuts, prompting a public appeal to keep it running for young people's access to jobs and education.",5.8967,31
+en_146,"NorthLink Ferries is phasing out plastic products, replacing them with paper and reusable alternatives to reduce single-use waste.",5.2218,25
+en_147,Historic Welshpool canal lock gates are being replaced as part of a £50m nationwide maintenance scheme.,5.2956,23
+en_148,"Thomas Collins pleaded guilty to weapons and cannabis charges, while his parents deny allowing their home to be used for cannabis cultivation.",5.4515,25
+en_149,"Over 8,600 runners completed the city's annual marathon, with medal delays caused by Storm Ali.",4.4563,24
+en_150,Dumfries and Galloway's council faces a £16m funding gap and plans a 4.79% council tax rise to cover costs and improve roads and traveller sites.,6.8034,41
+en_151,"LinksAir has cancelled its Cardiff-Norwich route due to lack of short-term profitability, disappointing the airport and raising concerns over passenger confidence.",5.9814,29
+en_152,A car crash in Peterstow killed two people; ambulance services and police are investigating and appealing for witnesses.,4.7361,23
+en_153,Theresa May's Brexit deadline faces political collapse amid party divisions and MPs' rejection of her compromise deal.,5.1124,22
+en_154,"Wales has consistently had higher avoidable death rates than England, with men significantly more affected and asthma-related deaths linked to medical complacency.",5.77,29
+en_155,"Loganair faces criticism over high fares to Stornoway, with island leaders urging cheaper prices despite offering discounts for students and residents.",5.6846,29
+en_156,"Wet weather caused chip timing system failure at the Leicester Marathon, leaving most runners without official times.",5.4437,21
+en_157,"A woman sentenced to 12 months in jail for leading dangerous uncontrolled dogs that attacked a nurse in Redcar, causing serious injuries.",5.6895,29
+en_158,"A yacht got stuck at Selsey Bill during pandemic restrictions, prompting public anger over coastguard and RNLI response despite government advice to stay home.",5.509,30
+en_159,"A fire at an airport's terminal caused closures, delays, and smoke inhalation incidents, with officials working to restore operations.",5.4916,26
+en_160,"Ofsted says Leeds' child protection services have improved significantly since 2009, with no children now at risk of harm.",4.9845,28
+en_161,The UK's new National Crime Agency recruits ambitious over-18s for a two-year training programme to combat organised and serious crime.,5.9304,28
+en_162,"Unsustainable scallop fishing off the Isle of Man has led to record catches, prompting calls for stricter limits to protect local fishermen and stocks.",5.8561,30
+en_163,"Lincolnshire Police is considering selling its city centre station, planning a new custody facility at headquarters instead.",5.3524,22
+en_164,"Dell's $24.4bn buyout offer is rejected by Southeastern Asset Management, which claims the company is worth nearly $43bn.",6.4199,33
+en_165,A 59-year-old woman died after being struck by a silver Vauxhall Insignia at a junction in Brierley Hill; a 37-year-old man has been released under investigation.,5.9985,43
+en_166,"Dr Martens reports strong global growth, driven by rising direct sales and expanding online presence.",5.551,19
+en_167,"Tom Jones apologises after Island Records executive misreads his new album as a joke, claiming no creative involvement.",5.673,23
+en_168,"Jersey reports rising Covid-19 cases, with hospitals under pressure, while a care home begins vaccine rollout amid hospitality closures.",5.0128,27
+en_169,"Heathrow and City airports faced widespread flight cancellations due to fog, with operators apologising for the disruption.",4.908,24
+en_170,"Egypt-mediated peace efforts reopened Israeli-Gaza crossings after violence, but protests and rocket attacks continue amid tensions over Palestinian refugee rights.",5.5614,26
+en_171,UK and US buyers were targeted by a Birmingham-based scam selling fake Covid-19 antibody test kits via the dark web.,5.3063,26
+en_172,The Isle of Man has shifted its parliament to digital sessions and tightened delivery rules due to a new Covid-19 cluster.,5.6289,26
+en_173,"Heavy rain caused severe flooding in Wendlebury, with residents blaming poor drainage and a proposed road project that could worsen the issue.",5.0997,28
+en_174,"A £180,000 ring bank flood barrier is being built in Thorney to protect homes and roads from future flooding.",5.652,29
+en_175,"A historic Plymouth building, once slated for demolition, will be redeveloped into a hotel by Urban Splash after receiving listed status.",5.2638,27
+en_176,The UK plans to reform the Cancer Drugs Fund by introducing cost-benefit analyses to make it more sustainable without cutting patient access.,6.4605,26
+en_177,A man convicted of grooming children was found dead in prison after being confronted by a paedophile hunter group.,5.7645,22
+en_178,"Takeaway.com wins bid to merge with Just Eat, creating a global meal delivery giant with €7.3bn in annual orders.",6.0523,28
+en_179,"Liverpool's Everyman theatre closes for redevelopment, with farewell events and a new 400-seat venue set to open in 2013.",6.3374,32
+en_180,Eurocopter is conducting further tests to identify the root cause of Super Puma ditchings after two incidents off Scotland.,4.3152,25
+en_181,"The Isle of Man government launches a £100m recovery plan, including event funding and job support, to boost post-pandemic economic activity.",5.957,32
+en_182,"Wukan villagers dispute claims that their elected leader Lin Zuluan confessed to bribery, calling it a forced admission amid ongoing land dispute tensions.",5.7129,29
+en_183,Anwar Ibrahim wins by-election in Port Dickson and vows to succeed Mahathir as PM in two years.,5.4802,24
+en_184,David Pountney receives Order of Merit for advancing Polish opera through performances at the Bregenz Festival.,5.8765,23
+en_185,Giant pandas identify each other by bleats up to 20 metres away but can only determine sex within 10 metres.,5.6608,28
+en_186,A new transport interchange in Hartlepool will boost public transit and welcome visitors during the Tall Ships event.,4.3426,22
+en_187,"Bath's new hybrid double-decker buses offer climate control, free Wi-Fi, and eco-friendly travel, supported by a £30m park-and-ride upgrade.",6.116,36
+en_188,A 22-year-old man was jailed for nine months after shining a powerful laser at a Glasgow helicopter during a child search.,5.9522,27
+en_189,"Highlands and Islands airport staff resume strike over unpaid wages, causing holiday period disruption.",4.5611,18
+en_190,St Albans to have 57 councillors as LGBCE consults on ward boundaries to ensure electoral equality and reflect community identities.,5.4557,28
+en_191,"A free app alerts beachgoers to sewage spills, helping them avoid pollution and related illnesses at 250 UK beaches.",5.6414,27
+en_192,"A £12.3m market redevelopment, funded by market revenues, includes roof replacements, new spaces and a major facade upgrade linked to the Eastgate project.",5.563,34
+en_193,Crosby warns Labour's weak polling on welfare and economy make them vulnerable to Conservative attacks ahead of the 2015 election.,5.0708,29
+en_194,"Nigel Wright resigns amid scandal over $90,000 cheque to senator, sparking ethics probe and wave of senatorial resignations.",5.8878,31
+en_195,A Huntsman spider found in a shipping container in Dumbarton has been identified and is being held for a specialist home.,5.7891,26
+en_196,"A Suffolk rector has been suspended amid allegations of misconduct, with his family expressing support and the diocese offering pastoral care.",4.8859,26
+en_197,A Rutland councillor received a curfew and resigned after posting threatening messages about UK leaders on Facebook.,4.6336,21
+en_198,"A man's family seeks answers after he vanished and was believed killed in a fight five years ago, with two men arrested and released under investigation.",5.3804,30
+en_199,"Michael Beaumont vows not to sell Sark's fief, despite calls for reform and end to feudal roles.",5.0459,23

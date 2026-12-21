@@ -1,0 +1,15 @@
+{
+  "model": "csebuetnlp/mT5_multilingual_XLSum",
+  "lang": "en",
+  "shots": 0,
+  "gpu": "Tesla T4",
+  "peak_gpu_mem_gb": 2.53,
+  "model_load_s": 16.6,
+  "mean_input_tokens": 366.7,
+  "settings": {
+    "max_length": 84,
+    "num_beams": 4,
+    "no_repeat_ngram_size": 2,
+    "dtype": "float32"
+  }
+}
