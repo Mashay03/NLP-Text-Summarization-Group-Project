@@ -140,9 +140,9 @@ An interrupted run continues when the same command is run again.
 - Each model script writes `results/<model>_<lang>.csv`, e.g. `results/qwen_en.csv`, with the columns
   `sample_id, generated_summary, inference_time_s, output_tokens`. Two-shot runs are named `qwen_2shot` and `gemma_2shot`.
 - `sample_id` (e.g. `en_007`, `id_142`) is the key P4 uses to join outputs across models.
-- **Same prompt for both LLMs.** Agree the wording once and store it in `src/prompts.py`. Suggested zero-shot prompts:
-  - English: `Summarise the following news article in one sentence.\n\nArticle: {text}\n\nSummary:`
-  - Indonesian: `Ringkaslah artikel berita berikut dalam satu kalimat.\n\nArtikel: {text}\n\nRingkasan:`
+- **Same prompt for both LLMs.** It is stored in `src/prompts.py` and must not change once full runs start. Zero-shot prompts:
+  - English: `Summarise the following news article in one sentence of about 20 words.\n\nArticle: {text}\n\nSummary:`
+  - Indonesian: `Ringkaslah artikel berita berikut dalam satu kalimat, sekitar 20 kata.\n\nArtikel: {text}\n\nRingkasan:`
 - **Same generation settings for both LLMs**: greedy decoding (`do_sample=False`) and the same `max_new_tokens` (e.g. 64).
 - Strip any preamble such as "Here is a summary:" before saving.
 - Record hardware with `nvidia-smi` and `free -h`, and peak GPU memory with `torch.cuda.max_memory_allocated()`.
