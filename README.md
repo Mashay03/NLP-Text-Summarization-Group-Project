@@ -23,7 +23,7 @@ We compare two instruction-tuned large language models, **Qwen3-4B-Instruct-2507
 | Fine-tuned baseline | mT5-XLSum | `csebuetnlp/mT5_multilingual_XLSum` | ~580M | Encoder–decoder Transformer | Fine-tuned on XL-Sum (no further training) |
 | Simple baseline | Lead-1 | n/a | n/a | n/a | First sentence of the article |
 
-Why these LLMs: both are open-weight, about 4B parameters (so they fit a free Colab T4 GPU in float16), instruction-tuned and multilingual with Indonesian support. Using the same size from two different developers keeps the comparison fair. Full justification is in Chapter 3 of the report.
+Why these LLMs: both are open-weight, about 4B parameters (so they fit a free Colab T4 GPU in 16-bit precision), instruction-tuned and multilingual with Indonesian support. Using the same size from two different developers keeps the comparison fair. Full justification is in Chapter 3 of the report.
 
 ## Repository structure
 
@@ -38,13 +38,15 @@ xlsum-summarisation/
 │       └── figures/
 ├── src/
 │   ├── prepare_data.py      # P1: download, clean, filter, sample
-│   ├── model_qwen.py        # P2: Qwen3-4B summaries
-│   ├── model_mt5.py         # P2: mT5-XLSum baseline
-│   ├── model_gemma.py       # P3: Gemma 3 4B summaries
-│   ├── baseline_lead1.py    # P3: Lead-1 baseline
-│   └── evaluate.py          # P4: ROUGE, BERTScore, timing tables
+│   ├── prompts.py           # P2, P3: prompt shared by both LLMs
+│   ├── models.py            # P2, P3: loading and generation for every model
+│   ├── run_model.py         # P2, P3: run qwen, gemma, mt5 or lead1 on the test sets
+│   ├── fewshot.py           # P2, P3: 2 examples per language from the validation split
+│   ├── evaluate.py          # P4: ROUGE, BERTScore, timing tables, charts
+│   ├── human_review.py      # P4: blind rating sheet and scores
+│   └── test_pipeline.py     # quick self-check, no downloads
 ├── app/app.py               # P4: Gradio demo
-├── notebooks/               # one Colab notebook per member
+├── notebooks/               # P1 data preparation; P2-P4 experiments and demo
 ├── results/                 # model outputs and metric tables
 ├── requirements.txt
 └── README.md
@@ -80,9 +82,8 @@ Qwen and mT5 are not gated, but setting `HF_TOKEN` also speeds up downloads.
 
 ### Loading the LLMs on a T4
 
-- Use `torch_dtype=torch.float16`. The T4 does not support bfloat16 natively.
-- Each 4B model needs roughly 8–9 GB of GPU memory in float16.
-- If Gemma produces empty or garbled text in float16, load it in 4-bit with `bitsandbytes` instead and record this in Chapter 5.
+- Both LLMs run in **bfloat16**. Gemma 3 can overflow in float16 and give empty or garbled text. The T4 only emulates bfloat16, so it is slower, but both LLMs are affected alike and memory use is the same.
+- Each 4B model needs roughly 8–9 GB of GPU memory.
 - Use **Qwen3-4B-Instruct-2507**, not plain `Qwen3-4B`: the plain version prints its reasoning before answering.
 
 ## Dataset
@@ -118,11 +119,26 @@ Steps:
 
 If the Hugging Face tokenizer fails to load (a known protobuf version clash on Colab), the script falls back to reading mT5's `spiece.model` with `sentencepiece`. The token counts are the same.
 
+## Running the experiments
+
+Open `notebooks/P2_P4_experiments.ipynb` in Colab, or run from the repository root:
+
+```bash
+python src/fewshot.py                    # once, before any 2-shot run
+python src/run_model.py --model qwen     # also: gemma, mt5, lead1
+python src/run_model.py --model qwen --shots 2
+python src/evaluate.py
+python src/human_review.py make
+python app/app.py
+```
+
+An interrupted run continues when the same command is run again.
+
 ## Shared conventions (all members)
 
 - **Never re-sample the test sets.** Every model reads `data/processed/{en,id}_test_200.csv`.
 - Each model script writes `results/<model>_<lang>.csv`, e.g. `results/qwen_en.csv`, with the columns
-  `sample_id, generated_summary, inference_time_s, output_tokens`.
+  `sample_id, generated_summary, inference_time_s, output_tokens`. Two-shot runs are named `qwen_2shot` and `gemma_2shot`.
 - `sample_id` (e.g. `en_007`, `id_142`) is the key P4 uses to join outputs across models.
 - **Same prompt for both LLMs.** Agree the wording once and store it in `src/prompts.py`. Suggested zero-shot prompts:
   - English: `Summarise the following news article in one sentence.\n\nArticle: {text}\n\nSummary:`
@@ -130,7 +146,7 @@ If the Hugging Face tokenizer fails to load (a known protobuf version clash on C
 - **Same generation settings for both LLMs**: greedy decoding (`do_sample=False`) and the same `max_new_tokens` (e.g. 64).
 - Strip any preamble such as "Here is a summary:" before saving.
 - Record hardware with `nvidia-smi` and `free -h`, and peak GPU memory with `torch.cuda.max_memory_allocated()`.
-- Save outputs every 50 articles. Free Colab disconnects after about 90 idle minutes.
+- `run_model.py` saves after every article. Free Colab disconnects after about 90 idle minutes.
 
 ## Known issues
 
@@ -140,7 +156,7 @@ If the Hugging Face tokenizer fails to load (a known protobuf version clash on C
 
 ## AI usage
 
-Generative AI (Claude) assisted with writing `prepare_data.py` and drafting this README. All outputs were run, checked and verified by the team. The full declaration is in Chapter 7 of the report.
+Generative AI (Claude) assisted with writing `prepare_data.py` and drafting this README. All outputs were run, checked and verified by the team. Claude Code also wrote the first version of the scripts in `src/` listed for P2–P4, `app/app.py` and the experiments notebook, which the team still has to review and run. The full declaration is in Chapter 7 of the report.
 
 ## References
 
