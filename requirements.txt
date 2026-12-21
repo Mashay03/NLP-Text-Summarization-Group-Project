@@ -7,10 +7,9 @@ huggingface_hub
 matplotlib
 
 # Models (P2, P3) - run on a Colab T4 GPU
-transformers>=4.51
+transformers>=4.56,<5
 accelerate
 torch
-bitsandbytes  # only if Gemma needs 4-bit loading
 
 # Evaluation (P4)
 rouge-score
