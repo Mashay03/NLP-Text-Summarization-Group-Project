@@ -1,0 +1,201 @@
+sample_id,generated_summary,inference_time_s,output_tokens
+id_000,"Jokowi-Kalla menang pilpres 2014 dengan 53,15% suara, diikuti Prabowo-Hatta yang mendapat 46,85%, meski Prabowo menolak hasil dan menyatakan mundur.",6.1994,60
+id_001,Prancis membatasi penggunaan mobil dan sepeda motor di Paris untuk mengatasi polusi udara yang mencapai rekor terburuk.,4.1707,36
+id_002,"Tujuh awak kapal Baltic Ace masih hilang setelah tabrakan dengan kapal Corvus J di perairan beku antara Belgia dan Belanda, dengan kondisi cuaca memburuk dan peluang penyelamatan menurun.",5.7811,58
+id_003,"Aktor O'Neal membela klaim bahwa lukisan Warhol miliknya, yang diberikan oleh Warhol untuk putranya, dalam sengketa dengan Universitas Texas.",4.1076,41
+id_004,"Lampard menyatakan antusiasme terhadap kembalinya Mourinho ke Chelsea, yang kini menjadi calon manajer utama setelah Benitez mundur.",4.7728,40
+id_005,"Topan Haiyan menyebabkan lebih dari 6.000 kematian di Filipina, dengan pemulihan membutuhkan minimal tiga tahun.",3.8976,37
+id_006,"Turki meluncurkan gelombang pemecatan massal setelah kudeta gagal, menargetkan anggota polisi, militer, dan akademisi di bawah alasan keamanan nasional.",5.4471,49
+id_007,"Serangan bandit di desa Gwasa, Nigeria, menewaskan termasuk anak-anak dan anggota satuan bela diri, dengan warga meminta bantuan pemerintah untuk melindungi desa-desa rentan.",5.8137,56
+id_008,"Bencana Fukushima memicu sentimen antinuklir di Jepang, meski pemerintah berupaya membuka kembali PLTN setelah pengecekan mendalam.",4.0833,44
+id_009,"Pencarian MH370 melibatkan 10 pesawat militer dan 9 kapal, tetap rumit karena kurangnya data ketinggian dan rute yang jelas.",4.441,46
+id_010,"Beltagi, tokoh Ikhwanul, dituduh menyulut kekerasan dan ditangkap setelah terus memprotes militer di Mesir.",5.396,38
+id_011,PM Tony Abbott menegaskan tidak ingin membuat harapan palsu dalam upaya membantu kasus hukum narkoba yang menimpa Andrew Chan dan Myuran Sukumaran.,3.3478,40
+id_012,"Diego Costa dihukum larang turun tiga pertandingan jika dinyatakan bersalah menginjak Emre Can, meski Chelsea mendukung penolakannya.",3.9359,42
+id_013,"Gol Sadiku bawa Albania ke peringkat tiga, sementara Inggris hanya perlu seri untuk lolos ke 16 besar.",3.4019,34
+id_014,"Sketsa arsitektural Raja George III ditemukan dengan gaya liar dan tanpa akses, menunjukkan kemungkinan karya saat dia mengalami kegilaan.",5.0929,43
+id_015,"Kekeringan dan konflik di Somalia memperparah kekurangan gizi, dengan 58.300 anak berisiko meninggal jika tidak diberi pertolongan.",4.0961,44
+id_016,Alcohol Concern meminta aturan baru untuk membatasi iklan alkohol yang menargetkan anak muda dan melarang iklan di bioskop film untuk remaja.,4.8622,41
+id_017,"Kota Qusair dikepung tentara Suriah dengan kerugian sisi pemberontak, sementara Assad menegaskan ketahanan pemerintahnya dan menolak perlawanan internasional.",5.3007,51
+id_018,"Sekitar 176 orang masih hilang setelah longsor lumpur di Oso, dengan pencarian terus berlangsung meski kondisi berbahaya dan hanya 200 penyelamat yang bertugas.",4.5239,51
+id_019,"Lemmy, pendiri Motorhead, meninggal setelah berjuang melawan kanker ganas, dikenang sebagai ikon rock dengan suara khas dan kontribusi besar bagi musik rock global.",5.0217,47
+id_020,"Dalam debat televisi soal Suriah, Shawabka melempar sepatu dan mengacungkan pistol ke arah Murad setelah dihina, yang menimbulkan keributan dan gugatan pembunuhan.",5.1564,55
+id_021,"Luca Modric mendekati transfer ke Real Madrid, dengan Spurs mencari pengganti dan menunggu keputusan sebelum mengumumkan kepastian.",4.1585,37
+id_022,"Sergio Aguero mencetak gol untuk Manchester City yang menang 3-0 atas Sunderland, memperkuat posisi mereka di klasemen.",3.5163,34
+id_023,"Seri Breaking Bad berakhir Oktober, dan Katzenberg ingin rilis episode secara online dengan langganan per acara untuk menarik pelanggan muda.",4.6901,36
+id_024,"L'Wren Scott ditemukan meninggal di New York diduga bunuh diri, menyebabkan penundaan konser Rolling Stones di Australia dan Eropa.",3.7382,38
+id_025,"Paus Fransiskus menghadiri misa besar di Tirana dan memuji koeksistensi agama, sambil menekankan pentingnya menghormati keberagaman dan menolak kekerasan berdasarkan agama.",5.3361,56
+id_026,"Tiga ledakan di dekat bus Borussia Dortmund menyebabkan luka pada pemain Marc Bartra, pertandingan ditunda, dan polisi menegaskan tidak ada ancaman bagi penonton.",5.2576,47
+id_027,Blackberry memperluas BBM ke Android dan iPhone untuk bangkit dari krisis penjualan dan kehilangan pasar.,3.6451,28
+id_028,"Foto-foto alam Australia dan dunia memenangkan penghargaan, menunjukkan keindahan dan kehidupan liar dalam keadaan alam yang beragam.",4.0011,40
+id_029,"Harga minyak turun tajam, mendorong OPEC meminta pertemuan darurat untuk mengurangi produksi, dengan Saudi menolak usul kuota baru.",4.8828,42
+id_030,"Aleppo, kota pusat perdagangan Suriah, kini terbagi dua dan dalam perang intensif antara pasukan pemerintah dan pemberontak.",4.0915,40
+id_031,"Menteri Pertahanan Jepang menyebut penerbangan pesawat Rusia di dekat wilayah Jepang sebagai tidak normal, meski hubungan keduanya tetap stabil.",4.1796,45
+id_032,"Pemerintah meminta masyarakat melaporkan akun media sosial dan situs radikal yang masih tayang, setelah memblokir beberapa akun dan situs yang mendukung aksi teror.",5.8013,49
+id_033,"Gencatan senjata di Yaman berakhir setelah serangan udara di Aden, dengan kelompok Houthi tidak hadir dalam pertemuan politik di Riyadh.",4.3652,41
+id_034,"Toyota menarik 12 juta kendaraan pada 2009 karena masalah akselerasi, mengakibatkan kerugian reputasi dan denda, meski tidak ada laporan kecelakaan fatal.",5.1455,53
+id_035,"Prancis dan Jerman sepakat menampung 24.000 pengungsi, tetapi usulan ini ditentang Hungaria.",4.6041,35
+id_036,"Protes besar terjadi di Mesir, dengan ribuan pengunjuk rasa menggugat Presiden Morsi yang menegaskan keteguhan kepemimpinannya dan menolak mundur.",4.6529,45
+id_037,"Snowden tiba di Moskow dan memperoleh suaka dengan syarat menghentikan pembocoran rahasia, sementara AS menjamin tidak akan dihukum mati.",4.6375,44
+id_038,"Siswa SMA Taruna Nusantara, Antonius Wisnu, meraih medali emas di lomba inovasi internasional dengan detektor telur busuk menggunakan senter dan sensor cahaya.",5.9941,49
+id_039,"Ferguson kritik lapangan Old Trafford yang mengganggu operan bola, sementara Rooney mencetak dua gol membawa United menang dan memperluas jarak tujuh angka dari City.",4.4959,46
+id_040,"Chris Watts mengakui membunuh istri dan dua anaknya, terancam hukuman seumur hidup, setelah keluarga memutuskan tidak menuntut hukuman mati.",4.8086,47
+id_041,"Markas udara Tabqa, terakhir yang dikuasai pemerintah Suriah di Raqqa, kini dikuasai Daulah Islamiyah setelah serangan udara dan perlawanan berlanjut.",5.3828,51
+id_042,"Hadiah lotere EuroMillion £90 juta di Inggris belum diketahui pemenangnya, dengan potensi kehilangan bunga hingga £9.000 per hari.",4.1192,46
+id_043,"Negara ini akan melegalkan ganja dengan harga Rp10.000 per gram, memungkinkan warga menanam enam pohon per rumah dan membeli hingga 40 gram per bulan melalui apotek.",4.9711,59
+id_044,"Wikipedia mengunci halaman politisi Romney dan rekan-rekannya karena lonjakan edit oleh publik, dengan harapan menjaga integritas artikel.",4.8723,35
+id_045,"Badai kencang menghantam Eropa, menyebabkan korban jiwa, kerusakan infrastruktur, dan banyak penerbangan serta perjalanan dibatalkan.",5.0924,44
+id_046,"AS dan HRW kritik kekerasan terhadap minoritas di Indonesia, menyebutkan penodaan agama dan hukuman yang tidak adil terhadap pelaku.",4.1768,42
+id_047,"Anthony Martial menjalani tes kesehatan untuk ManU, dengan potensi kontrak yang bisa membuatnya jadi pemain ketiga termahal di klub.",4.0999,36
+id_048,Tom Hanks dan Spielberg akan memerankan agen CIA James Donovan dalam film berdasarkan kejadian sebenarnya tentang pembebasan pilot U2 yang ditangkap di Rusia.,3.766,43
+id_049,"David Moyes dianggap sebagai kandidat utama pengganti Alex Ferguson di Manchester United, meski pengalaman Eropa masih terbatas.",3.9192,34
+id_050,"Unjuk rasa di Dhaka mengecam serangan terhadap umat minoritas dan pegiat hak asasi, dengan polisi menangkap ribuan orang namun hanya sedikit yang diduga militan.",5.2778,48
+id_051,"Polda Sulteng dan Mabes Polri menyelidiki dugaan penyiksaan oleh aparat polisi di Poso tahun 2007, dengan menyatakan belum tentu melibatkan Densus 88.",5.9216,56
+id_052,"Gempa magnitudo 6,7 di dekat Pulau Kos dan Bodrum menyebabkan kerusakan bangunan, luka pada ratusan orang, dan gangguan transportasi.",4.8961,45
+id_053,"Frank Lampard mencetak gol ke-203 untuk Chelsea, mencatat rekor baru dan membawa tim ke posisi tiga klasemen dengan tiket ke Liga Champions.",4.3663,39
+id_054,"Dua pria Australia ditahan karena diduga merekrut warga untuk berperang di Suriah, yang telah menelan lebih dari 100.000 korban.",4.3701,41
+id_055,"Wartawan James Foley dihentikan oleh ISIS di Libia, disebut warga Inggris, dan keluarga menangis atas kematian putranya yang membawa penderitaan Suriah ke dunia.",4.8208,52
+id_056,"Di Kenya, homoseksualitas dihukum hingga 14 tahun, dan dua pria menggugat pemeriksaan dubur yang mereka klaim diskriminatif, meski hakim menilai hal itu sah di bawah hukum.",5.916,62
+id_057,Peserta aksi di Jakarta mendesak Arab Saudi mengusut tuntas dugaan pembunuhan jurnalis Jamal Khashoggi dan menuntut perlindungan hak asasi manusia.,4.6024,44
+id_058,"Pria bersenjata menyerang kedubes Korsel di Tripoli dengan mobil, menyebabkan dua korban tewas, sementara ledakan di kedubes Maroko tidak melaporkan korban.",5.2318,50
+id_059,"Riz Ahmed dinilai paling berpengaruh sebagai aktor, rapper, dan aktivis, dengan penghargaan dari Time dan pengakuan dari Lin-Manuel Miranda dan tokoh-tokoh lain.",4.9024,46
+id_060,"Yoo Byung-eun, pendiri gereja, ditemukan tewas dengan DNA dan sidik jari yang cocok, meski penyebab kematian masih diselidiki.",5.1716,44
+id_061,"Valerie Trierweiler mengungkap kisah pribadi dan kesulitan hidupnya dalam buku ""Merci Pour Ce Moment"" setelah perceraian dengan Presiden Hollande.",4.6121,43
+id_062,"Warga Suriah kecewa karena dunia tidak peduli terhadap kekerasan dan korban, meski mendukung pihak-pihak ekstrem.",4.4227,39
+id_063,Lukisan diduga karya Banksy di Cheltenham menggambarkan penyadapan telepon dan menarik perhatian ratusan orang.,3.8674,36
+id_064,"Penyanyi Bieber memiliki 17,8 juta follower sungguhan, kurang dari Lady Gaga yang mencapai 19 juta, menurut riset Socialbakers.",3.7324,43
+id_065,"Qianzhousaurus sinensis, sepupu Tyrannosaurus rex dengan moncong 35% lebih panjang, ditemukan di Cina dan diperkirakan lebih cepat dan tersembunyi.",5.4469,49
+id_066,Roberto Martinez memimpin Wigan juara Piala FA 2013 sebelum meninggalkan klub untuk bergabung dengan Everton.,3.9974,34
+id_067,Film *The Imitation Game* mengisahkan peran Alan Turing dalam memecahkan kode Enigma dan mendapatkan pengakuan di Festival Film London.,3.4591,34
+id_068,"Mantan PM Silvio Berlusconi meluncurkan album musik ""Cinta Sejati"" setelah mengundurkan diri, kembali ke hobi menyanyi sejak remaja.",4.6996,45
+id_069,"Kucing Izzy selamat dari perjalanan 12 hari di kontainer dari Israel ke Inggris, bertahan tanpa makanan atau air, dan kini berharap mendapat pemilik baru.",4.8316,47
+id_070,Putin menyatakan rincian pendanaan 'kolam cadangan' Brics sebesar US$100 miliar masih dibahas untuk mengatasi tekanan mata uang akibat penghentian stimulus AS.,5.5782,52
+id_071,"Virus MERS yang mematikan dan sulit ditularkan terus menyebar di Arab Saudi, dengan kasus dan kematian meningkat, meski belum ada vaksin.",4.4001,42
+id_072,"Penemuan obat untuk malaria dan penyakit parasit oleh Campbell, Omura, dan Tu telah mengubah kehidupan ratusan juta orang di dunia.",3.934,38
+id_073,"Lelaki Lebanon ditangkap di Johannesburg dengan ratusan berlian bernilai US$2,3 juta yang ditemukan di tubuhnya saat pemeriksaan keamanan.",3.7656,44
+id_074,Malala menyatakan pentingnya dialog dengan Taliban untuk perdamaian dan ingin kembali ke Pakistan menjadi politisi untuk memperjuangkan pendidikan bagi semua anak.,3.8695,37
+id_075,"Wanita hamil hanya perlu asam folat dan vitamin D sebagai suplemen, bukan suplemen mahal, karena makanan sehat sudah cukup untuk kebutuhan nutrisi.",5.5608,44
+id_076,"Jose Antonio, gelandangan selama 25 tahun, menangis saat melihat transformasi penampilannya di salon La Salvajeria yang memperlihatkan perubahan drastis.",4.5904,44
+id_077,"Remaja 17 tahun didakwa dalam kasus pemerkosaan berkelompok di Delhi, menolak dakwaan, dan akan diadili di pengadilan anak meski ada permintaan untuk diadili sebagai dewasa.",5.4245,55
+id_078,"Taliban Pakistan hadir dalam perundingan tapi pemerintah menunda, sementara kelompok itu menuntut hukum syariah dan pembebasan tahanan.",4.8445,44
+id_079,"McDonald's akan membuka gerai pertama di Vietnam melalui mitra Henry Nguyen, menantu perdana menteri, setelah bertahun-tahun berusaha.",3.6855,38
+id_080,"DARPA mengadakan kompetisi robot untuk mempercepat penanggulangan bencana dengan intervensi minimal, dengan 17 tim dari berbagai negara berpartisipasi dan hadiah US$2 juta.",4.9639,54
+id_081,"AST meminta pembatalan tawaran kontrak baru untuk Wenger karena kegagalan belanja pemain, sementara Arsenal tetap tidak komentar.",4.6583,35
+id_082,Pemerintah Inggris akan memberikan kompensasi £14 juta dan mengakui penyesalan atas penyiksaan terhadap ribuan warga Kenya selama pemberontakan Mau Mau di 1950-an.,5.9592,58
+id_083,"Angka kehamilan remaja di Inggris turun, tetapi para pegiat khawatir akan lengah dan dampaknya serius di masa depan.",3.9035,38
+id_084,"Pria bersenjata menggeruduk stasiun TV NOS, mengancam penyiar dan menyampaikan ancaman bom serta serangan dunia maya.",4.8066,39
+id_085,"PDI Perjuangan memilih Megawati sebagai ketua umum secara konsisten, meski ada kritik soal pengkultusan dan kebutuhan regenerasi partai.",5.0153,43
+id_086,"Simpanse memiliki bahasa isyarat disengaja yang paling mirip dengan komunikasi tubuh manusia, menurut penelitian di Uganda.",3.9728,35
+id_087,"Tren positif bursa saham diprediksi berhenti Agustus karena perbaikan birokrasi, infrastruktur, dan kestabilan politik pasca-pemilu.",5.6015,47
+id_088,"Khalid dan Ibrahim el Bakraoui, warga Belgia yang terlibat serangan teror di Brussels, ditangkap di Gaziantep dan dideportasi, dengan Turki memperingatkan Belgia soal risiko terorisme.",5.872,56
+id_089,"Kirkpatrick, 74, menyangkal tuduhan pelecehan terhadap anak di 1980an dan akan menghadapi pengadilan pada 19 Agustus.",4.1471,45
+id_090,"NATO menerjunkan pasukan tambahan di Balkh, Afghanistan, setelah ledakan bom menewaskan dan melukai warga sipil, termasuk banyak perempuan dan anak-anak.",5.159,47
+id_091,"Ribuan aktivis, profesional, dan pekerja di Turki mengadakan demonstrasi di Taksim dan Ankara menuntut pemecatan polisi, larangan gas air mata, dan pengunduran diri PM Erdogan.",5.1198,49
+id_092,"Didier Drogba pindah ke Shanghai Shenhua dengan gaji US$300.000 per minggu, memicu arus pemain top Eropa ke Asia Timur karena gaji tinggi.",5.4889,50
+id_093,"Indonesia paling mendukung pentingnya agama dalam survei global, sementara tingkat pendidikan berhubungan dengan penurunan keyakinan terhadap agama.",3.8653,42
+id_094,"Sergio Aguero mencetak gol pertama untuk Manchester City melawan Arsenal, yang akhirnya menang setelah menyamakan kedudukan di menit akhir.",3.9149,38
+id_095,"Worawi Makudi, mantan anggota komite eksekutif FIFA, dilarang 90 hari karena dinyatakan bersalah pemalsuan dokumen dan melanggar kode etik.",4.307,46
+id_096,"Temuan logam di Australia merupakan pertama kali sejak April, dengan penyelidikan internasional dimulai untuk menentukan penyebab hilangnya MH370.",4.6855,41
+id_097,Koalisi organisasi kemanusiaan seru masyarakat internasional untuk membantu rakyat Suriah yang terdampak krisis kemanusiaan akibat perang selama tiga tahun.,5.2293,51
+id_098,"Fabian Delph bergabung dengan Manchester City dengan nomor 18, peninggalan Frank Lampard, setelah sukses membantu Aston Villa menghindari degradasi dan bermain untuk tim nasional Inggris.",5.3002,51
+id_099,"Demonstran Taiwan menolak kesepakatan dagang dengan Cina, menyebutnya merugikan ekonomi dan menimbulkan tekanan dari Beijing.",4.185,39
+id_100,"60% suara memilih ""Tidak"" dalam pemilihan tentang kesepakatan penyelamatan Yunani, menolak perundingan dengan kreditor dan memperkuat posisi pemerintah untuk mempertahankan usulan.",5.0761,56
+id_101,"Polisi menangkap tujuh pelaku perampokan toko emas dengan bahan peledak dan senjata, diduga terkait terorisme, termasuk keterkaitan dengan kasus perampokan bank tahun 2010.",6.8273,62
+id_102,Pemblokiran Twitter di Turki karena dugaan korupsi melibatkan PM Erdogan akhirnya akan dicabut setelah keputusan pengadilan.,3.9247,38
+id_103,"Harga minyak dunia turun tajam karena peningkatan pasokan dan melemahnya permintaan global, menciptakan risiko deflasi bagi ekonomi Jepang, Eropa, dan Cina.",4.8956,54
+id_104,"Meryl Streep menghormati Margaret Thatcher sebagai perintis perempuan dalam politik, yang menghadapi kebencian tetap berpegang pada idealisme.",4.5204,39
+id_105,"Shakespeare First Folio, yang mengumpulkan 38 drama termasuk Macbeth, ditemukan di Perpustakaan Saint Omer dan mengalami kerusakan pada halaman awal.",4.3371,46
+id_106,"Suriah menerima usulan Rusia soal senjata kimia, namun rincian penerapannya belum jelas, sementara AS menolak taktik penundaan dan meminta kejelasan.",5.043,51
+id_107,Danny Welbeck mencetak dua gol membawa Inggris menang 3-1 atas Slovenia dan tetap di puncak grup E.,3.1521,31
+id_108,"Malala Yousafzai, perempuan muda yang memperjuangkan pendidikan anak perempuan, ditembak Taliban pada 2012 dan kini menjadi simbol perjuangan hak asasi manusia global.",5.9563,53
+id_109,Laurent Gbagbo ditangkap dan akan diadili setelah perang empat bulan yang menyebabkan ribuan kematian dan pengungsi.,3.5952,37
+id_110,"Polisi Austria dan Hungaria menemukan 70 mayat membusuk di truk boks bekas perusahaan unggas di dekat perbatasan, dengan dugaan korban tewas sebelumnya saat melintasi Austria.",5.2863,55
+id_111,Pria 46 tahun ditangkap di Inggris karena diduga terlibat dalam pelanggaran hak asasi manusia selama perang saudara di Nepal 1996–2006.,5.7108,50
+id_112,"Josef Wesolowski, bekas duta Vatikan di Dominika, meninggal wajar usai dituduh melakukan pelecehan seksual terhadap anak-anak.",3.821,41
+id_113,"Tiga pembom bunuh diri menewaskan 32 orang di Brussels, dengan salah satu, Mohamed Abrini, mengaku sebagai ""pria bertopi"" yang melarikan diri.",4.1135,43
+id_114,Garis pemisah di Sao Paulo membingungkan dan membahayakan meski dinas lalu lintas menyatakan sesuai peraturan.,4.0632,35
+id_115,"Film Identity Thief, meski kritis buruk, mencatatkan pendapatan terbesar tahun ini karena kondisi cuaca buruk.",3.7507,31
+id_116,"Pantai Gading mengalahkan Jepang 2-1 dengan dua gol dari Bony dan Gervinho, menyamai posisi Kolombia di puncak Grup C.",3.8115,43
+id_117,Lima anggota One Direction diizinkan tampil di Filipina dengan syarat membayar uang jaminan US$4.470 karena dugaan pelanggaran narkoba.,4.7367,45
+id_118,"Kereta barang dari Cina tiba di London setelah perjalanan 12.000 km melalui 14 negara, menjadi bagian dari Jalan Sutra Baru yang mempercepat dan mengurangi biaya perdagangan.",6.0988,59
+id_119,Dr Jeffrey Sherwin dan istrinya mengumpulkan 300 karya seni surrealisme yang kini dipamerkan di berbagai galeri internasional.,4.148,37
+id_120,Inggris memperkenalkan pemeriksaan paspor bertahap untuk memantau penumpang dan mencegah imigrasi ilegal serta melacak aktivitas penjahat dan teroris.,5.4233,48
+id_121,"Hamilton raih kemenangan ke-41 dan ke-2 di Suzuka, menyamai rekor Senna, dalam balapan yang penuh emosi dan memperkuat posisinya di klasemen.",4.7058,50
+id_122,Google melarang anak di bawah 13 tahun menggunakan Google Glass karena risiko mengganggu perkembangan penglihatan.,3.7303,30
+id_123,"Pesawat King Air yang disewa BSF jatuh dan terbakar di Dwarka, menewaskan 10 orang penumpang.",5.121,35
+id_124,"PM Davutoglu menyebut Salih Necar, warga Suriah dari YPG, sebagai pengebom konvoi militer di Ankara, dengan dukungan logistik dari PKK, yang dituduh terlibat dalam serangan tersebut.",4.9333,54
+id_125,"Mahasiswa menjadi sasaran penjahat untuk pencucian uang melalui tawaran pekerjaan palsu yang menjanjikan, dengan 19% yang setuju menjadi ""bagal uang"".",4.5717,48
+id_126,"Asap mengungsi di Mosul saat pasukan Irak menyerang wilayah ISIS, dengan Abu Ayoub al-Atar, pemimpin kekerasan, dilaporkan tewas.",5.6092,44
+id_127,"PBB mengizinkan pengibaran bendera Palestina, memicu kebanggaan dan emosi di kalangan rakyat Palestina, sementara Israel menolak dan memprotes langkah tersebut.",4.6597,50
+id_128,"Wanita Saudi mengemudi mobil secara ilegal untuk memprotes larangan berabad-abad, dengan polisi menegakkan denda dan janji patuh, sementara aktivis menyerukan hak mengemudi sebagai bentuk perlawanan.",5.8217,57
+id_129,"Komisi Kerajaan menemukan lebih dari 4.000 tuduhan pelecehan anak di sektor keagamaan, dengan Gereja tidak pernah melaporkan kasus ke pemerintah.",5.1828,51
+id_130,"Vaksin Zika masih dalam tahap awal, perlu beberapa bulan pengembangan sebelum uji coba pada manusia.",3.4508,30
+id_131,"Penjualan tablet Android naik tajam di 2013, menguasai pasar di negara berkembang, sementara Apple tetap unggul di segmen high-end.",4.1057,44
+id_132,Mesir memperpanjang keadaan darurat selama dua bulan karena ketidakstabilan politik dan kerusuhan pendukung Morsi.,4.6318,35
+id_133,Israel terus menyerang Gaza sementara perundingan di Kairo dan upaya PBB mencari kesepakatan tenang dan penghentian serangan.,4.7399,38
+id_134,"Skandal korupsi Petrobas melibatkan pembayaran US$30 juta untuk kontrak, dengan beberapa petinggi dihukum dan aksi unjuk rasa meluas.",4.3767,45
+id_135,"Ledakan bom di Kairo dan Delta Sungai Nil menewaskan polisi, disebut sebagai penentangan terhadap Presiden Sisi, dengan kelompok militan terus menyerang sejak jatuhnya Morsi.",5.5478,53
+id_136,"AS dan Inggris khawatir serangan udara tidak cukup menyelamatkan Kobane, dengan perlawanan milisi yang lemah dan risiko kota lain jatuh ke tangan ISIS.",4.7662,47
+id_137,Patung Louis XVI di Katedral St Denis menunjukkan jejak DNA yang menunjukkan keterkaitan genetik dengan Henri IV melalui garis ayah.,4.8936,40
+id_138,Tiga partai utama Inggris menolak usulan kenaikan gaji parlemen sebesar £7.600 karena dianggap tidak tepat saat pegawai pemerintah mengalami pemotongan gaji.,5.8107,54
+id_139,"Lebih 10.000 senapan dan 120.000 pisau disita di 27 provinsi setelah penyelidikan empat bulan, menunjukkan jaringan senjata ilegal yang diduga dikendalikan oleh keluarga dan",5.1275,64
+id_140,"Beras Fukushima pertama kali diekspor ke Singapura setelah lolos standar keamanan ketat, mencoba memulihkan kepercayaan pasar global setelah bencana nuklir 2011.",5.3136,54
+id_141,"Serial Glee, meski penontonnya turun, tetap populer di kalangan muda dan sukses secara musik, dengan pengembangan cerita ke dunia kuliah di New York.",4.7188,45
+id_142,"Injeksi sel punca pada pasien stroke menunjukkan pemulihan kecil hingga menengah, tetapi efeknya masih bisa jadi placebo, dan penelitian ini hanya awal dari jalan panjang.",5.553,51
+id_143,"Harry Styles menggugat untuk melarang paparazzi menguntit kegiatan pribadinya, menyatakan kebencian terhadap mereka meski tidak menargetkan penggemar.",5.0169,45
+id_144,Pemilu lokal di Donetsk dan Luhansk dinyatakan sebagai pelanggaran perjanjian Minsk oleh Presiden Ukraina.,3.3083,32
+id_145,"Twitter menghentikan layanan Vine karena kurangnya inovasi, meski sebelumnya mengakuisisi platform tersebut dengan harga mahal.",4.1674,33
+id_146,"Perdana Menteri Inggris Cameron memblokir konten pornografi yang menggambarkan perkosaan untuk melindungi anak-anak, dengan menerapkan filter otomatis di seluruh internet.",5.5577,49
+id_147,"Everton mencatat pemasukan terbesar sejarah dengan £120,5 juta dari siaran TV, penjualan pemain, dan tiket, mencapai angka tertinggi dibanding musim sebelumnya.",4.9141,53
+id_148,"Pavlo Lapsyn, 25, didakwa terlibat terorisme di Inggris antara April hingga Juli, termasuk pembelian bahan peledak dan modifikasi ponsel, setelah serangan terhadap masjid dan pembunuhan Lee Rigby",5.2849,64
+id_149,"Tarif angkutan umum naik maksimal 10% karena kenaikan BBM, sementara Organda akan mogok nasional dan meminta insentif dari pemerintah.",6.1869,45
+id_150,"PBB dituduh tidak bertanggung jawab atas wabah kolera di Haiti meski disebabkan oleh sanitasi buruk, dengan pengacara korban menantang kekebalan hukum tersebut.",5.7415,51
+id_151,"Pria asal Arab meretas akun Zuckerberg karena diabaikan saat melaporkan kelemahan privasi Facebook, yang kemudian diperbaiki tanpa bayaran.",4.2816,40
+id_152,"Boko Haram mengumumkan kesetiaan kepada ISIS dalam rekaman yang belum diverifikasi, menandai ekspansi kekhalifahan Islamis ke Afrika Barat.",5.4521,41
+id_153,"Malaysia naik ke ""Tier 2 Watch List"" setelah memperkuat upaya penanganan penyelundupan manusia, meski AS tetap khawatir terhadap jumlah kasus yang tuntas.",5.2047,51
+id_154,"Fondasi candi Hindu terbesar di Bali ditemukan di Penatih, diperkirakan abad ke-13, dengan panjang hingga 11 meter dan lebih panjang lagi.",5.5244,46
+id_155,"Virus H10N8 baru yang ditemukan di Cina memicu kecemasan karena potensi menyebar antar manusia dan mematikan, mirip dengan H7N9.",4.7186,46
+id_156,Defia Rosmaniar dan atlet perempuan lainnya membawa Indonesia ke peringkat empat Asian Games dengan empat medali emas.,4.1352,33
+id_157,"Pasangan mabuk menabrak dan mengubur wanita tua di Cina, memicu kemarahan publik dan perbandingan dengan kasus pembunuhan sebelumnya.",5.114,43
+id_158,Presiden Obama mengijinkan sanksi terhadap Korea Utara atas serangan cyber terhadap Sony Pictures.,3.2432,27
+id_159,"Pesawat Trigana Air dinyatakan hilang kontak dan diduga menabrak Gunung Tangok di Papua, dengan 54 orang penumpang dan kru.",4.4312,41
+id_160,"Krim kopi di Swiss mengejutkan pelanggan dengan gambar Hitler dan Mussolini, yang kemudian dicabut dan diakui sebagai kesalahan.",3.7466,38
+id_161,"Toko di Cina dituduh diskriminatif terhadap orang Cina karena larangan masuk, padahal alasan sebenarnya adalah mencegah pesaing meniru desain.",5.094,48
+id_162,"Pemeriksaan daging sapi di kereta api oleh kelompok Hindu memicu konflik, termasuk kekerasan terhadap warga Muslim.",3.7387,38
+id_163,"Pemerintah Ethiopia memblokir media sosial sementara untuk menghindari gangguan saat ujian, dengan kekhawatiran terhadap kontrol pemerintah terhadap media dan risiko pembatasan lebih luas.",4.9156,54
+id_164,"Tiga wartawan al-Jazeera dituduh membantu kelompok teroris Ikhwanul Muslimin dan ditahan di Mesir, menyangkal tuduhan sambil menuntut keadilan.",4.7509,45
+id_165,"Suu Kyi menyatakan kebebasan mengambil keputusan meski tak bisa jadi presiden, dengan NLD unggul dalam pemilu yang dinilai demokratis meski ada ketidakadilan terhadap kelompok tertentu.",5.8684,61
+id_166,"Jose Mourinho kembali ke Chelsea setelah sebelumnya sukses di Porto, Inter Milan, dan Real Madrid.",3.8497,24
+id_167,"Jet Ukraina menyerang markas udara di Kramatorsk, yang dikuasai milisi pro-Rusia, sementara Rusia memperingatkan akan perang saudara dan memicu kekhawatiran invasi.",5.9757,56
+id_168,"Chelsea menang 3-0 atas Southampton, naik ke peringkat keempat, dengan kemenangan beruntun tanpa kebobolan.",3.7326,34
+id_169,"Pasukan pemerintah menguasai kembali balai kota di timur Ukraina, sementara Rusia memperingatkan akibat operasi militer Kiev, dan AS menuduh Rusia melanggar kesepakatan Jenewa.",4.9838,59
+id_170,"Matador perempuan Karla de los Angeles terluka parah saat serudukan banteng di Meksiko, dengan banteng Gamusino nyaris menewaskan dirinya.",4.7636,43
+id_171,"ISIS menghancurkan dan menjual patung kuno di Nimrud, menyerang warisan budaya kuno Irak secara sistematis.",4.1406,33
+id_172,"Senator berbeda pendapat soal respons terhadap serangan Orlando, dengan Republik menekankan perang terhadap ekstremisme Islamis dan Demokrat menuntut pengawasan lebih ketat terhadap pembelian senjata.",4.6191,57
+id_173,"Pemerkosaan beramai-ramai di bus Delhi 2012 memicu kemarahan nasional, dengan remaja 17 tahun dihukum maksimal tiga tahun penjara di penjara anak.",6.067,54
+id_174,"Pink Floyd menang dalam sengketa dengan EMI karena kontrak menjamin integritas album, membatasi penjualan lagu secara individual dan meminta kompensasi.",4.0406,40
+id_175,"Kljestan terkejut dengan komentar Ibrahimovic soal kumisnya, sementara sejarah adu mulut antara mereka dan pemain lain terus tercatat.",4.6156,44
+id_176,"Kim Jong-un mempromosikan Hyon Yong-choi sebagai wakil panglima militer setelah mencopot Ri Yong-ho, menandakan langkah penting dalam memperkuat kekuasaan militer di Korut.",6.4163,54
+id_177,"Obama meminta Senat segera mengisi posisi hakim Agung setelah kematian Scalia, yang bisa mengubah keseimbangan kekuatan MA antara konservatif dan liberal.",4.6498,45
+id_178,Polisi Michael Slager ditangkap setelah menembak Walter Scott yang melarikan diri setelah mobilnya dihentikan karena lampu belakang rusak.,4.6915,39
+id_179,"Aung San Suu Kyi kunjungi India untuk memperkuat hubungan demokrasi dan ekonomi, sementara India mempertahankan pendekatan pragmatis terhadap Burma.",5.6592,47
+id_180,"Martin Freeman memerankan Bilbo Baggins dalam ""The Hobbit"", film sekuel ""Lord of the Rings"" yang dibagi menjadi dua bagian dan sedang dalam proses produksi.",4.4911,42
+id_181,"Yunani menggabungkan empat tunggakan utang menjadi satu pembayaran 1,5 miliar Euro pada 30 Juni untuk menekan kreditor dan mempercepat kesepakatan dengan IMF.",5.3836,51
+id_182,"Kematian Lonesome George, kura-kura terakhir dari spesies Pulau Pinta, menjadi simbol kehilangan satwa langka dan daya tarik wisata di Galapagos.",4.7821,46
+id_183,"Fernando Torres mencetak empat gol membawa Spanyol menang 7-0 atas Tahiti, menunjukkan perbedaan besar antara sepakbola profesional dan amatir.",4.7226,43
+id_184,"Pengebom bunuh diri ISIS menyerang antrian gaji tentara di Yaman, menambahkan korban jiwa dalam konflik yang telah menewaskan 7.000 orang dan mengungsi 3 juta warga.",6.4765,58
+id_185,"John Terry menegaskan tidak ada konflik dengan Benitez, meski jarang diturunkan, dan kemenangan atas Fulham membantu Chelsea lolos ke Liga Champions.",4.3579,40
+id_186,"Prancis memperkenalkan undang-undang baru untuk melarang Amazon memberikan pengiriman gratis untuk buku dengan diskon hingga 5%, demi melindungi toko buku independen.",5.4088,48
+id_187,"Menteri Sriprakash Jaiswal kena kritik karena komentar dianggap menghina perempuan, meski menyatakan hanya bercanda dan meminta maaf, namun tuntutan hukum tetap diberikan.",6.159,57
+id_188,"Pesan palsu menipu pemilik iPhone dengan klaim akun Apple akan kedaluwarsa, mengarahkan ke situs palsu untuk mencuri data pribadi dan kartu kredit.",4.0784,45
+id_189,"Ribuan warga Bangladesh dan Rohingya mengungsi akibat topan Mahasen, dengan PBB memperingatkan ancaman besar terhadap 8,2 juta orang.",3.9481,42
+id_190,"Beberapa negara mendapat izin lintas terbang ke Indonesia tanpa hambatan, dengan TNI mempercepat proses dan membantah tuduhan menyembunyikan data radar.",5.9608,44
+id_191,Nikolay Alexeyev akan kembali ke Mahkamah Eropa untuk membatalkan larangan parade gay dan menuntut keadilan atas diskriminasi berdasarkan orientasi seksual.,4.485,47
+id_192,"Ebola menular melalui cairan tubuh, bukan udara, dan meski status darurat dicabut, ada laporan baru kasus muncul di Liberia.",3.6791,41
+id_193,"Serena Williams kalah di AS Terbuka 2015, memupus harapan meraih semua gelar Grand Slam, meski sebelumnya menang di tiga turnamen besar.",5.0622,45
+id_194,"Pemerintah Suriah mempertahankan blokade di Aleppo, sementara koalisi pemberontak mencapai kemajuan di Manbij dengan dukungan AS.",4.4006,41
+id_195,"Pihak berwenang Mesir menuduh Ikhwanul Muslimin berada di balik ledakan di Al-Haram, Giza, yang menewaskan empat orang dan melukai 13 lainnya.",4.7774,50
+id_196,"Penumpang marah karena penerbangan PIA tertunda, menyalahkan Rehman Malik, yang membela diri dengan menyatakan masalah teknis bukan karena dirinya.",4.8429,43
+id_197,"Madagascar 3, dengan bintang Hollywood, menjadi film animasi terlaris di Inggris, mengalahkan beberapa film lain di Box Office.",3.7611,34
+id_198,"Stevan Jovetic mengungkap minatnya terhadap Arsenal, meski saat ini tetap berada di Fiorentina.",3.5284,31
+id_199,"TKI Indonesia Elis Elis Kurniasih tewas tertimpa beton dari lantai 5 di asrama agen PJTKI di Hong Kong, dengan keluarga menolak uang duka karena keinginan keadilan dan hak-haknya.",6.9873,60
