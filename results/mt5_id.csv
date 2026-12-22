@@ -1,0 +1,201 @@
+sample_id,generated_summary,inference_time_s,output_tokens
+id_000,"Komisi Pemilihan Umum (KPU) menyatakan Joko Widodo-Jusuf Kalla menang dalam pemilihan presiden 2014, yang diikuti oleh pasangan Prabowo Subianto-Hatta Rajasa.",16.3602,47
+id_001,"Pembatasan mengemudi di kota Paris, Prancis, mulai diberlakukan untuk tiga hari setelah polusi udara melampaui ambang batas aman.",14.3146,35
+id_002,Sebuah kapal yang membawa bendera Bahama bertabrakan dengan kapal kontainer di lepas pantai Belanda.,17.1326,27
+id_003,"Aktor film Love Story, Michael O'Neal, mengatakan Andy Warhol memberikan lukisan potret Farrah Fawcett untuknya.",15.259,33
+id_004,"Pemain tengah Chelsea, Frank Lampard, mengatakan ia senang bila Jose Mourinho kembali ke klub tersebut.",13.2306,26
+id_005,Pemerintah Filipina mengatakan jumlah korban Topan Haiyan di negara itu telah mencapai lebih dari 7.000 orang.,15.0162,30
+id_006,"Pemerintah Turki mengumumkan telah memecat lebih dari 20.000 pegawai negeri sipil, termasuk ratusan akademisi.",12.6663,31
+id_007,Sedikitnya 30 orang tewas akibat serangan oleh bandit bersenjata di Nigeria.,8.9793,22
+id_008,Pemerintah Jepang mempertimbangkan untuk menghentikan pembukaan pembangkit listrik tenaga nuklir setelah bocornya reaktor Fukushima.,15.791,33
+id_009,Pencarian pesawat Malaysia Airlines yang hilang lebih dari tiga bulan lalu masih terus berlanjut.,10.4646,24
+id_010,"Pihak berwenang Mesir menangkap salah satu pemimpin Ikhwanul Muslimin, Mohamed Beltagi.",16.1361,25
+id_011,Pemerintah Australia mengatakan ia berusaha hingga titik terakhir untuk membantu dua warga Australia yang dijatuhi hukuman mati.,13.3869,31
+id_012,"Pemain tengah Chelsea, Diego Costa, menolak dakwaan Asosiasi Sepakbola Inggris, FA, atas tuduhan menginjak pemain Liverpool, Emre Can.",15.7662,39
+id_013,Albania dan Rumania lolos langsung ke peringkat tiga grup Piala Eropa setelah bermain imbang tanpa gol di Grup A.,19.8835,33
+id_014,"Sebuah sketsa arsitektural karya Raja Inggris, George III, ditemukan di British Library.",16.9567,25
+id_015,PBB memperingatkan bahwa kekeringan yang melanda Somalia telah menewaskan lebih dari 60 orang.,17.5039,26
+id_016,Sebuah lembaga anak muda di Inggris menyerukan agar iklan produk beralkohol dilarang muncul di bioskop.,13.7061,26
+id_017,Pemerintah Suriah mengatakan telah mengambil alih kota Qusair dari tentara pemberontak di Lebanon.,10.195,28
+id_018,"Pencarian korban selamat dari sebuah lumpur di kota Seattle, Amerika Serikat, masih terus berlanjut.",12.5349,27
+id_019,Sejumlah anggota kelompok musik rock Motorhead mengatakan mereka telah meninggal dunia pada usia 87 tahun.,14.2437,25
+id_020,Seorang politisi Suriah mengajukan gugatan hukuman seumur hidup setelah mengacungkan senjata pada seorang pembawa acara televisi.,15.3115,32
+id_021,"Pemain tengah Tottenham Hotspur, Luka Modric, akan berunding dengan Real Madrid untuk mencari pengganti.",14.3233,26
+id_022,Manchester City mencatat kemenangan pertama di Liga Primer setelah mengalahkan Sunderland 3-0 di Stadion Etihad.,14.468,23
+id_023,"Produser film Breaking Bad, Steven Spielberg, mengumumkan rencana untuk memperpanjang 'umur' seri itu selama lima musim.",10.8634,32
+id_024,Rolling Stones akan menggelar konser di Australia setelah meninggalnya L'Wren Scott.,10.6655,22
+id_025,Paus Fransiskus mengatakan tidak ada yang menganggap dirinya sebagai senjata Tuhan ketika merencanakan dan melaksanakan tindakan kekerasan dan penindasan.,11.6909,36
+id_026,Pertandingan Liga Champions antara Borussia Dortmund dan Bayern Muenchen ditunda setelah terjadi tiga ledakan di dekat bus tim.,13.3044,31
+id_027,Produsen telepon pintar Blackberry mengumumkan akan memperluas layanan pesan BBM di Android dan iPhone.,9.8406,27
+id_028,"Seekor paus bungkuk jantan mengelilingi paus yang terdampar di perairan Australia, memenangi penghargaan bergengsi Wildlife Photography Awards.",18.1676,37
+id_029,Harga minyak mentah terus melemah sejak awal 2016 dan mendorong beberapa negara mengusulkan pengurangan pasok ke pasar dunia.,14.919,32
+id_030,"Pasukan pemerintah Suriah melancarkan serangan udara terhadap sejumlah rumah sakit di kota Aleppo, yang dikuasai pemberontak.",17.4994,32
+id_031,"Menteri Pertahanan Jepang, Itsunori Onodera, mengatakan pesawat-pesawat militer Rusia melakukan penerbangan di dekat wilayahnya.",15.7549,38
+id_032,"Kementerian Komunikasi dan Informatika (Kominfo) telah memblokir beberapa akun dan video yang mendukung aksi pemboman di Sarinah, Jakarta.",17.0225,35
+id_033,Gencatan senjata antara pemberontak Houthi dan tentara pemerintah Yaman berakhir tanpa kesepakatan.,19.1981,29
+id_034,"Perusahaan otomotif Jepang, Toyota, menarik lebih dari tujuh juta kendaraan karena masalah tombol jendela.",15.7238,30
+id_035,Prancis dan Jerman telah menyepakati rencana untuk menyebarkan ribuan pengungsi dan migran ke wilayah Eropa barat.,14.8505,32
+id_036,"Presiden Mesir, Mohammed Morsi, mengumumkan batas waktu yang ditetapkan untuk mengakhiri gelombang protes yang melanda negara itu.",15.4531,35
+id_037,"Pembocor rahasia intelijen Amerika Serikat, Edward Snowden, sudah meninggalkan bandara Sheremetyevo di Moskow.",11.9783,31
+id_038,"Seorang siswa SMA Taruna Nusantara Magelang, Jawa Tengah, mengembangkan detektor telur busuk versi industri.",12.1631,28
+id_039,"Manajer Manchester United, Alex Ferguson, mengatakan timnya beruntung bisa menang 2-1 atas Southampton.",14.1412,23
+id_040,"Seorang pria di Colorado, Amerika Serikat, mengaku bersalah membunuh istrinya dan dua anaknya pada Agustus lalu.",18.0632,28
+id_041,Pasukan pemerintah Suriah kembali menguasai sebuah markas udara yang dikuasai oleh kelompok yang menamakan diri Negara Islam atau ISIS.,14.7326,35
+id_042,"Salah satu undian lotere terbesar di Eropa, EuroMillion, digelar di Inggris pada Selasa malam waktu setempat.",14.4689,31
+id_043,"Uruguay akan menjadi negara pertama di dunia yang melegalkan penanaman, penjualan dan konsumsi mariyuana.",8.0729,24
+id_044,"Halaman calon presiden Amerika Serikat dari Partai Republik, Mitt Romney, ikut dikunci oleh Wikipedia karena alasan kepekaan.",7.9878,32
+id_045,Sedikitnya tujuh orang tewas akibat badai angin kencang yang melanda Eropa.,8.5478,25
+id_046,"Amerika Serikat mengatakan kekerasan atas nama agama di Indonesia ""mengancam reputasi Indonesia dalam toleransi beragama"".",7.9322,26
+id_047,"Manchester United menandatangani perpanjangan kontrak dengan penyerang asal Prancis, Anthony Martial, sekitar £60,7 juta.",10.5842,31
+id_048,Tom Hanks diduga akan menyutradarai sebuah film yang dibintangi Steven Spielberg.,5.9674,22
+id_049,Manajer Everton David Moyes akan dipastikan sebagai bos baru Manchester United dalam 24 jam ke depan.,6.4582,22
+id_050,"Unjuk rasa di ibu kota Bangladesh, Dhaka, mengecam pembunuhan seorang penulis blog sekuler, Ripon Charkavarti.",8.862,33
+id_051,Polda Sulawesi Tengah akan mengecek video yang memperlihatkan sejumlah anggota polisi bersenjata lengkap tengah menginterogasi warga sipil di Poso.,11.142,38
+id_052,"Gempa kuat mengguncang pulau Kos, Yunani, dan menewaskan sedikitnya 20 orang, kata Badan Meteorologi Klimatologi dan Geofisika (BMKG).",10.7461,41
+id_053,Frank Lampard mencetak rekor gol untuk Chelsea setelah mengalahkan Aston Villa 2-1.,8.4406,19
+id_054,Polisi Australia menahan seorang pria yang diduga bertanggung jawab merekrut warga Australia untuk berperang di Suriah.,5.5759,27
+id_055,"Presiden Amerika Serikat, Barack Obama, mengecam video pemenggalan wartawan Amerika, James Foley, di Libia.",5.7593,27
+id_056,Seorang hakim di Kenya menolak gugatan dua pria yang mengaku dipaksa melakukan hubungan seksual sesama pria.,7.9039,26
+id_057,Sejumlah wartawan di Jakarta menggelar aksi protes menuntut Arab Saudi mengusut tuntas kasus hilangnya jurnalis Jamal Khashoggi.,8.569,34
+id_058,"Sebuah bom meledak di Kedutaan Besar Korea Selatan di ibukota Libia, Tripoli.",7.0501,23
+id_059,"Aktor Riz Ahmed masuk dalam daftar tokoh yang paling berpengaruh di Inggris, menurut majalah Time.",8.7649,28
+id_060,"Jenazah Yoo Byung-eun, yang sempat menjadi buronan aparat keamanan Korea Selatan selama beberapa bulan, ternyata telah membusuk.",11.8915,35
+id_061,"Mantan ibu negara Prancis, Valerie Trierweiler, menulis buku tentang 'kisah cinta' Presiden Francois Hollande.",7.3379,30
+id_062,Pemerintahan Presiden Suriah Bashar al-Assad dan kelompok yang menamakan diri Negara Islam (IS) menyebabkan kekecewaan bagi para pengungsi.,9.1912,38
+id_063,"Sebuah lukisan yang diduga karya seniman asal Inggris, Banksy, terlihat di dinding di Cheltenham.",9.6344,27
+id_064,Justin Bieber memiliki pengikut terbanyak di Twitter setelah mengalahkan Lady Gaga tahun lalu.,8.4523,21
+id_065,"Para ilmuwan telah menemukan seekor pemangsa yang berhidung panjang, Pinocchio rex, di Cina.",6.9004,25
+id_066,Roberto Martinez resmi ditunjuk menjadi manajer Everton untuk menggantikan David Moyes.,4.8088,21
+id_067,Benedict Cumberbatch akan membintangi film The Imitation Game di Festival Film London tahun ini.,5.1403,22
+id_068,Mantan Perdana Menteri Italia Silvio Berlusconi telah meluncurkan album baru dengan lagu-lagu yang dinyanyikan sejak remaja.,9.1257,32
+id_069,"Seekor kucing yang terjebak dalam kotak kargo selama 12 hari tanpa makanan dan air, akhirnya 'terkunci' dari Israel ke Inggris.",8.2556,36
+id_070,Pemerintah Rusia mengumumkan akan menggalang dana sebesar US$100bn atau sekitar Rp11 triliun kepada negara-negara Brics.,7.8706,36
+id_071,Virus Sindrom Pernafasan Timur Tengah (MERS) telah menewaskan tiga orang di Arab Saudi.,6.7054,25
+id_072,Dua ilmuwan Amerika Serikat yang mengembangkan obat-obatan baru untuk mengatasi penyakit malaria telah mendapat penghargaan Nobel.,9.4262,31
+id_073,Seorang lelaki ditangkap di Afrika Selatan setelah berupaya menyelundupkan ratusan berlian.,8.2561,24
+id_074,"Remaja Pakistan, Malala Yousafzai, mengatakan tugas pemerintah dan Amerika Serikat untuk memecahkan masalah dan mengakhiri perang adalah melalui dialog.",10.7126,38
+id_075,Para peneliti di Inggris mengatakan tidak ada kebutuhan bagi wanita hamil untuk mengonsumsi multivitamin.,5.9203,24
+id_076,"Seorang pria tunawisma di kota Majorca, Spanyol, menjadi gelandangan setelah ia mengubah penampilannya.",7.293,29
+id_077,"Seorang remaja berusia 17 tahun yang didakwa melakukan pemerkosaan beramai-ramai atas seorang mahasiswi di Delhi, India, menolak dakwaan.",11.6438,39
+id_078,Perundingan antara pemerintah Pakistan dan kelompok Taliban tentang penerapan hukum syariah di Pakistan telah dimulai di ibukota Islamabad.,8.1551,33
+id_079,McDonald's mengatakan akan membuka gerai pertamanya di Vietnam pada akhir tahun ini.,7.2562,20
+id_080,"Bencana-bencana seperti reaktor nuklir Fukushima, Jepang, dan Korsel, bisa membuat kita duduk tanpa berbuat apa-apa.",11.0992,37
+id_081,"Manajer Arsenal, Arsene Wenger, mestinya membatalkan tawaran kontrak baru yang ditawarkan oleh Asosiasi Sepak Bola Inggris (AST).",7.9154,38
+id_082,Pemerintah Inggris akan mengumumkan paket kompensasi kepada para korban pemberontakan Mau Mau di Kenya.,5.5988,24
+id_083,Para pegiat kesehatan reproduksi remaja di Inggris meminta semua pihak tidak berpuas diri karena angka kehamilan mereka turun.,7.1334,31
+id_084,"Seorang pria bersenjata menggeruduk sebuah stasiun televisi milik pemerintah Belanda, NOS, di tengah penyelidikan oleh petugas keamanan.",8.2638,36
+id_085,PDI Perjuangan kembali memilih Megawati sebagai ketua umum partai itu selama tiga periode.,7.7048,23
+id_086,"Bahasa isyarat simpanse 'paling mirip' dengan komunikasi tubuh manusia, kata para peneliti.",6.1319,27
+id_087,Kestabilan politik dan lancarnya pemilu presiden merupakan sinyal bahwa presiden baru mendatang akan mendongkrak perdagangan Indonesia.,6.3512,31
+id_088,"Presiden Turki, Recep Tayyip Erdogan, mengatakan Belgia membebaskan seorang pria yang diduga pelaku serangan bom bunuh diri di Brussels pada Selasa (22/03).",8.2627,40
+id_089,Aktris Australia Kevin Kirkpatrick akan menghadapi tuduhan pelecehan seksual terhadap seorang anak.,5.353,23
+id_090,"Sedikitnya 12 orang tewas setelah sebuah bus mini di Provinsi Balkh, Afghanistan utara, dihantam oleh bom.",6.326,31
+id_091,"Kelompok aktivis di Turki menuntut pemecatan kepala polisi setelah demonstrasi berdarah di ibukota, Istanbul.",8.5148,27
+id_092,"Bintang Chelsea, Didier Drogba, memutuskan untuk melanjutkan karier sepak bola di Cina.",8.9446,24
+id_093,"Indonesia menempati peringkat teratas dalam survei yang dilakukan oleh badan amal Inggris, Win/Gallup.",8.42,27
+id_094,"Manchester City mencatat kemenangan 2-1 atas tuan rumah Arsenal di lanjutan Liga Primer, di Stadion Wembley, London.",8.0322,27
+id_095,"FIFA melarang Ketua Asosiasi Sepak Bola Thailand, Worawi Makudi, terlibat dalam sepak bola selama tiga bulan.",7.4899,31
+id_096,Pihak berwenang Malaysia mengatakan mereka menemukan puing-puing yang diduga dari pesawat Malaysia Airlines MH370.,9.031,28
+id_097,Tujuh organisasi kemanusiaan menyerukan kepada masyarakat internasional untuk membela rakyat Suriah yang mengalami krisis perang.,6.8381,30
+id_098,"Penyerang Aston Villa, Fabian Delph, akan meninggalkan Manchester City pada akhir musim ini.",4.9568,24
+id_099,Puluhan ribu mahasiswa di Taiwan menggelar unjuk rasa di depan gedung parlemen untuk menentang kesepakatan dagang dengan Cina.,9.2221,31
+id_100,"Ratusan warga Yunani memberikan suara ""tidak"" atas persyaratan penyelamatan internasional.",9.6274,26
+id_101,"Polisi menangkap tujuh orang yang diduga terkait dengan kasus terorisme dalam operasi penangkapan terhadap pelaku perampokan toko emas di Cilegong, Jakarta Barat.",13.4315,42
+id_102,Twitter akan diblokir setelah pemerintah Turki menutup aksesnya selama dua tahun.,4.2109,18
+id_103,"Harga minyak mentah menembus titik terendah dalam lima tahun terakhir, menurut Badan Energi Internasional (IEA).",7.7119,30
+id_104,"Meryl Streep menyampaikan belasungkawa atas kematian mantan Perdana Menteri Inggris, Margaret Thatcher.",7.9635,27
+id_105,Halaman pertama dan bagian pendahuluan dari buku Shakespeare First Folio ditemukan di sebuah perpustakaan di Prancis.,5.6219,28
+id_106,Menteri Luar Negeri Suriah Walid al-Muallem mengatakan negaranya menyetujui usulan Rusia untuk menempatkan senjata kimia di bawah kendali internasional.,11.105,43
+id_107,Tim nasional Inggris mencatat kemenangan 2-1 atas Slovenia dalam pertandingan Grup E Piala Dunia.,8.0503,24
+id_108,Tentara Pakistan menangkap 10 anggota faksi yang terlibat dalam penembakan Malala Yousafzai.,6.9434,25
+id_109,"Presiden Afrika Selatan, Alassane Ouattara, mengatakan mantan kepala negara Laurent Gbagbo sudah dibebaskan dari penjara setelah ditangkap oleh pasukan keamanan.",8.4832,41
+id_110,"Polisi Austria mengatakan, jumlah mayat yang ditemukan di sebuah lori di Austria sudah mencapai 70 orang.",10.6,29
+id_111,Kepolisian Inggris menangkap seorang pria yang dituduh bertanggung jawab atas perang saudara di Nepal.,5.748,25
+id_112,"Mantan Duta Besar Vatikan di Republik Dominca, Josef Wesolowski, meninggal dunia setelah diadili atas tuduhan pelecehan seksual terhadap anak-anak.",10.9415,39
+id_113,Polisi di Belgia menangkap dua pria yang diduga sebagai saudara laki-laki tiga pembom bunuh diri di bandara Brussels.,8.164,32
+id_114,"Para pengendara sepeda motor di Sao Paulo, Brasil, berusaha mengikuti garis pemisah di bagian utara kota itu.",7.8177,29
+id_115,Identity Thief menjadi film dengan pendapatan terbesar di Amerika Serikat.,5.2863,19
+id_116,Jepang menundukkan Pantai Gading 2-0 dalam pertandingan babak penyisihan Grup C Piala Dunia 2014 di Brasil.,8.3949,29
+id_117,Biro Imigrasi Filipina memerintahkan dua anggota band One Direction membayar uang jaminan sebelum pentas di negara tersebut.,7.8569,30
+id_118,"Sebuah rangkaian kereta cepat dari Cina melewati perjalanan 12.000 km dari Yiwu, Cina, ke London.",6.0189,28
+id_119,"Rumah mantan kolektor Inggris, Dr Jeffrey Sherwin, sudah kehabisan tempat.",5.9983,22
+id_120,Pemerintah Inggris akan memperkenalkan pemeriksaan paspor bagi penumpang yang meninggalkan negara itu sesuai jadwal.,7.1991,27
+id_121,"Pembalap McLaren, Lewis Hamilton, mengatakan kemenangannya di Grand Prix Jepang merupakan kemenangan yang emosional.",6.173,28
+id_122,Google melarang anak-anak berusia di bawah 13 tahun menggunakan kacamata pintar mereka.,6.1967,22
+id_123,"Sedikitnya 10 orang tewas setelah sebuah pesawat ringan jatuh di negara bagian Uttar Pradesh, India, kata para pejabat.",8.7725,33
+id_124,Perdana Menteri Turki mengatakan telah menemukan hubungan langsung dengan serangan bom di Ankara yang menewaskan 28 orang.,8.2149,29
+id_125,Para mahasiswa di Inggris menjadi salah satu sasaran jaringan penjahat untuk kepentingan pencucian uang.,6.2094,27
+id_126,"Mufti kelompok yang menyebut diri Negara Islam ISIS, Abdullah al-Badrani, tewas dalam serangan koalisi yang dipimpin Amerika Serikat di Mosul.",11.7434,39
+id_127,"Presiden Palestina, Mahmud Abbas, mengatakan, ""rasa bangga"" di kalangan rakyatnya ketika dunia mengambil keputusan untuk mengibarkan bendera negaranya di PBB.",9.9435,42
+id_128,Polisi Arab Saudi menghentikan enam perempuan yang mengemudi mobil karena melanggar larangan mengemudikan mobil.,9.7064,25
+id_129,Komisi Kerajaan Australia mengatakan lebih dari 2.000 anak dilaporkan kepada pemerintah sekuler terkait tuduhan pelecehan seksual terhadap anak.,10.4029,36
+id_130,"Organisasi Kesehatan Dunia (WHO) mengatakan vaksin Zika masih perlu waktu beberapa bulan lagi, sebelum bisa diujicobakan ke manusia.",6.7567,36
+id_131,"Penjualan tablet iPad di Amerika Serikat naik tajam sepanjang 2013, yang merupakan peningkatan terbesar sejak 2013.",8.0135,28
+id_132,Presiden Mesir Adly Mansour memutuskan untuk memperpanjang keadaan darurat selama dua bulan.,6.1908,22
+id_133,Israel dan Hamas telah melakukan perundingan di Kairo untuk mencari kesepakatan dalam upaya damai di Gaza.,8.7579,29
+id_134,Jaksa penuntut Brasil menjatuhkan hukuman penjara kepada seorang mantan petinggi perusahaan energi Petrobras.,7.097,27
+id_135,"Sebuah ledakan di dekat istana presiden di ibukota Mesir, Kairo, menewaskan tiga orang dan melukai delapan lainnya.",7.2332,33
+id_136,Amerika Serikat dan Inggris khawatir serangan udara tidak akan mampu mempertahankan kota Kobane Suriah yang dikuasai kelompok militan Negara Islam.,9.9199,37
+id_137,"Sebuah DNA langka yang diyakini milik mantan raja Prancis, Louis XVI, memiliki kemiripan fisik dengan darah yang diawetkan, kata para ilmuwan.",8.2522,41
+id_138,"Menteri Keuangan Inggris, Danny Alexander, menolak usulan kenaikan gaji anggota parlemen.",6.3596,25
+id_139,Polisi Cina mengatakan telah menyelidiki jaringan penyebaran senjata geng yang diduga memiliki kartu nama.,5.2575,25
+id_140,"Para petani di kawasan yang terkena dampak bencana nuklir Fukushima, Jepang, mengatakan mereka telah melakukan pengapalan beras yang diproduksi di Singapura.",12.0585,40
+id_141,Fox Entertainment akan mengembangkan dua seri lagi serial TV komedi musikal Glee.,4.7387,17
+id_142,Sembilan pasien stroke yang menjalani perawatan percobaan klinis telah memiliki kemampuan untuk menggerakkan jari mereka.,10.2688,29
+id_143,"Salah seorang anggota grup boy band One Direction, Harry Styles, menolak gugatan pengadilan atas larangan juru foto bayaran menguntit kegiatan pribadinya.",10.6549,38
+id_144,"Presiden Ukraina mengatakan pemilu lokal di dua daerah timur negara itu adalah ""pelanggaran besar"" terhadap perjanjian Minsk.",11.5795,31
+id_145,"Twitter mengumumkan akan menghentikan layanan berbagi video, Vine, dalam beberapa bulan ke depan.",12.8823,24
+id_146,"Perdana Menteri Inggris, David Cameron, akan mengumumkan kebijakan pemblokiran konten pornografi online.",15.491,26
+id_147,"Klub sepak bola Everton mengumpulkan keuntungan sebesar £16,3 juta atau sekitar Rp1,9 triliun pada musim 2012-2013.",19.4125,34
+id_148,Seorang mahasiswa Ukraina dikenakan dakwaan terkait dengan ledakan di masjid yang menewaskan seorang pria.,9.831,29
+id_149,"Kepala Organisasi Angkutan Darat (Organda) Pusat, Jonan Soelistyo, mengatakan tarif angkutan umum darat tidak akan naik.",12.7801,36
+id_150,PBB mencabut kekebalan hukum atas wabah kolera di Haiti.,13.1204,17
+id_151,"Seorang pria Arab mendapat peringatan tentang kelemahan yang ditemukannya oleh pemilik akun Facebook, Mark Zuckerberg.",15.5264,28
+id_152,"Kelompok yang menamakan diri Negara Islam atau ISIS mengatakan mereka telah menerima sumpah setia kepada pemimpin mereka, Abu Bakr al-Baghdadi.",17.7982,38
+id_153,"Pemerintah Malaysia menaikkan statusnya di ""Tier 2 Watch List"" setelah Amerika Serikat meminta agar negara itu tetap berada di bawah standar perlindungan korban penyelundupan manusia.",13.2943,42
+id_154,Tim arkeologi menemukan fondasi candi Hindu terbesar yang pernah ditemukan di Bali.,9.667,22
+id_155,Para ilmuan di Cina mengatakan dua orang tewas akibat virus flu burung jenis baru di negara itu.,10.2508,26
+id_156,Tim Merah-Putih menjadi tuan rumah Asian Games 2018 dengan meraih empat medali emas.,10.1033,21
+id_157,Seorang pasangan di Cina ditahan karena menabrak seorang wanita tua di provinsi Zhejiang.,9.9792,24
+id_158,Amerika Serikat memberikan sanksi baru terhadap Korea Utara setelah perusahaan Sony Pictures Entertainment diserang peretas.,13.6338,26
+id_159,"Pesawat Trigana AirBK YRN yang hilang kontak telah ditemukan di Kampung Distrik 3 Okbape, Kabupaten Pegunungan Bintang Papua.",15.059,37
+id_160,Sebuah toko mebel Swiss meminta maaf karena menjual krim kopi dengan gambar Adolf Hitler dan Benito Mussolini.,11.2596,28
+id_161,"Sebuah toko pakaian di Beijing, Cina, melarang tamu Cina masuk ke toko tersebut, setelah sejumlah pegawai mengatakan bahwa mereka tidak memiliki aturan ras.",18.4173,41
+id_162,Sekelompok pria di India dituduh menyimpan daging sapi di dalam gerbong penumpang kereta api.,15.087,25
+id_163,Pemerintah Ethiopia memblokir layanan media sosial seperti Facebook dan Twitter hingga Rabu (13/07).,10.0362,23
+id_164,Tiga wartawan al-Jazeera diadili di Mesir atas tuduhan melakukan terorisme.,9.3076,23
+id_165,"Pemimpin oposisi Myanmar, Aung San Suu Kyi, diprediksi akan meraih kemenangan besar dalam pemilihan parlemen pada Minggu (08/11).",11.628,36
+id_166,Chelsea menyambut kembali Jose Mourinho sebagai manajer baru klub tersebut.,11.99,15
+id_167,Perdana Menteri Ukraina Olexander Turchynov mengatakan pemberontak pro-Rusia telah melancarkan operasi militer di Kramatorsk.,12.2411,34
+id_168,"Manajer Chelsea, Antonio Conte, mengaku senang dengan kemenangan 2-0 atas Southampton di lanjutan Liga Primer Inggris.",10.8687,28
+id_169,Pasukan pendukung pemerintah Ukraina telah menguasai kembali balai kota Sloviansk di bagian timur ibukota Kiev.,10.7516,29
+id_170,Seorang matador perempuan asal Meksiko nyaris tewas akibat serudukan banteng dalam acara olah raga kaum pria.,18.3715,33
+id_171,"Kelompok yang menamakan diri Negara Islam (ISIS) menghancurkan kota kuno Asiria, Nimrud, di Irak.",9.9628,27
+id_172,Para wakil rakyat Amerika Serikat memberikan suara bulat kepada Senat terkait usulan untuk mencegah serangan bersenjata.,10.1679,29
+id_173,"Juru pengadilan di ibukota India, Delhi, memutuskan seorang remaja laki-laki berusia 17 tahun yang diperkosa beramai-ramai di bus pada Desember 2012.",13.0897,39
+id_174,"Pengadilan Tinggi Inggris memutuskan bahwa lagu-lagu Pink Floyd tidak boleh dipisahkan tanpa izin oleh perusahaan musik Amerika Serikat, EMI.",16.7885,37
+id_175,"Mantan penyerang Paris St-Germain (PSG), Sacha Kljestan, mengatakan hidungnya sangat buruk setelah Zlatan Ibrahimovic memicu adu mulut.",14.8134,38
+id_176,"Pemimpin Korea Utara, Kim Jong-un, menunjuk Hyon Yong-choi sebagai wakil panglima militer, seperti dilaporkan media pemerintah Korea Selatan, KCNA.",20.5619,42
+id_177,Presiden Amerika Serikat Barack Obama mendesak Senat bertindak cepat untuk mengisi posisi kosong hakim Mahkamah Agung AS.,15.0029,29
+id_178,"Seorang polisi kulit putih ditangkap karena diduga melakukan penembakan di kota North Charleston, Amerika Serikat.",12.249,28
+id_179,Pemimpin pro-demokrasi Burma Aung San Suu Kyi akan berkunjung ke India dalam kunjungan tiga hari.,11.2776,28
+id_180,Sutradara film Inggris Peter Jackson mengatakan film ''The Hobbit'' sudah selesai.,15.4493,23
+id_181,Pemerintah Yunani mengatakan akan menggabungkan empat tunggakan utang dengan Dana Moneter Internasional (IMF) untuk mengatasi krisis keuangan negara tersebut.,19.5314,38
+id_182,Pemerintah Ekuador mengawetkan salah satu kura-kura yang pernah hidup di dunia.,9.3488,21
+id_183,"Pelatih tim nasional Spanyol, Eddy Etaeta mengatakan timnya tidak akan pernah menang dalam pertandingan melawan Tahiti di babak penyisihan Grup B Piala Konfederasi.",15.8511,43
+id_184,"Sebuah pengebom bunuh diri menewaskan sedikitnya 30 tentara di kota pelabuhan Aden, Yaman, kata para pejabat.",11.7328,33
+id_185,"Mantan kapten Chelsea, John Terry, mengatakan tidak akan diturunkan dalam pertandingan Liga Champions melawan Fulham.",16.1558,28
+id_186,Parlemen Prancis mengesahkan undang-undang baru yang mengizinkan toko-toko online menawarkan potongan harga bagi buku-buku yang dijual dengan harga diskon.,12.8396,40
+id_187,Seorang menteri pertambangan India sudah menyampaikan permintaan maaf atas komentarnya yang dianggap menghina perempuan.,15.544,27
+id_188,Blogger di Inggris memperingatkan para pengguna Apple untuk tidak mengakses situs internet palsu setelah beredar pesan pendek ke para pemilik iPhone yang mengatakan akun Apple mereka segera kedaluwarsa.,15.343,46
+id_189,Topan Mahasen yang melanda Bangladesh dan Burma telah menewaskan sedikitnya tujuh orang di negara bagian Rakhine.,11.9996,31
+id_190,Izin lintas terbang bagi penerbangan tidak reguler telah diberikan oleh TNI Angkatan Udara untuk periode 17 hingga 20 Maret.,11.3438,34
+id_191,Pemerintah kota Moskow telah melarang parade gay di kota itu.,11.8478,17
+id_192,"Presiden Liberia, Johnson Sirleaf, mengatakan negaranya telah mencabut status darurat virus Ebola.",14.3905,24
+id_193,Serena Williams mengatakan ia masih punya motivasi setelah kalah di AS Terbuka tahun lalu.,15.1392,25
+id_194,"Koalisi pemberontak di Aleppo, Suriah, mengatakan bahwa mereka telah tersingkir dari kota tersebut.",12.2704,28
+id_195,"Sedikitnya tiga orang tewas dan 13 lainnya cedera dalam sebuah ledakan di Kairo, Mesir.",15.8073,27
+id_196,"Para penumpang penerbangan di Pakistan meminta maaf setelah mantan menteri luar negeri, Rehman Malik, terpaksa naik ke pesawat.",13.2964,36
+id_197,"Film animasi Madagascar 3 menjadi film terlaris di Eropa dengan penjualan tiket sebesar £15 juta poundsterling, ungkap kantor berita box office Inggris.",14.2406,42
+id_198,Stevan Jovetic mengatakan ia telah masuk radar Arsenal untuk bermain di Liga Champions.,8.6521,22
+id_199,Keluarga tenaga kerja Indonesia di Hong Kong menolak uang duka cita HK$ 50.000 yang ditawarkan agen Sunlight Employment yang menempatkan Elis Kurniasih.,16.5987,39

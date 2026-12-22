@@ -1,0 +1,201 @@
+sample_id,generated_summary,inference_time_s,output_tokens
+en_000,A flood-damaged visitor centre at the National Museum of Literature has been closed for the first time.,8.6152,26
+en_001,"Tigers have been captured in a forest in the northern Indian state of Tamil Nadu, officials say.",12.8189,26
+en_002,"The National Trust is offering ""hand-sized"" pieces of Wellington Monument to people as mementoes.",11.0023,24
+en_003,A new £12m theatre complex has been closed due to the coronavirus pandemic.,9.361,20
+en_004,A new play park has been opened in Worcestershire to mark the 400th anniversary of a battle.,16.2641,25
+en_005,Heavy rain and strong rains have caused flooding in the Indian city of Tamil Nadu.,12.5116,23
+en_006,A Scottish environmental body is to receive a multi-million pound funding boost to promote biodiversity in the south of Scotland.,12.5889,32
+en_007,A pair of black poles have been named as the winners of this year's Turner Prize for Rubbish Art.,11.836,30
+en_008,"More than 200 cases of child sexual exploitation have been referred to a Shropshire council, the BBC has learned.",13.3129,30
+en_009,"New trains are to be rolled out in the Lake District as part of a scheme to ""lure passengers back"".",13.7101,29
+en_010,Guernsey's charities are being asked to apply for grants to help them during the coronavirus lockdown.,12.0283,29
+en_011,The family of a man who died after being restrained by police have called for an investigation into his death.,13.4756,28
+en_012,"Three Tyneside councils have rejected plans for a Clean Air Zone, which could see drivers charged up to £1.50 to cross bridges.",22.8943,38
+en_013,Former Mexican boxer Jorge Camacho has died in a cardiac arrest.,12.5408,22
+en_014,Companies in Northern Ireland have been forced to withdraw from talks with a body responsible for attracting investment.,16.0733,28
+en_015,The Irish government has confirmed that Donald Trump will visit the Republic of Ireland in November.,12.0025,20
+en_016,"A leopard has escaped from a car plant in the Indian capital, Delhi, after being spotted on CCTV.",12.0214,28
+en_017,"A derelict pub has been listed as an ""eyesore"" by a council.",11.7957,22
+en_018,Culture Minister Ed Vaizey has defended the way S4C was funded by the UK government.,14.113,23
+en_019,A police officer has apologised for failing to get to grips with a litter gathering in Harrogate.,12.7187,28
+en_020,A campaigner has taken part in a walk to highlight the lack of British Sign Language interpreters.,12.6967,25
+en_021,"The number of potholes damaged on Oxfordshire's main road has risen by more than a third, according to the county council.",15.8195,36
+en_022,"A woman who was attacked with acid during a drive has said she is ""devastated"".",13.6177,23
+en_023,"A councillor in Middlesbrough has said she is ""concerned"" about a supermarket chain's handling of coronavirus cases.",12.9384,30
+en_024,I've been looking at the early days of Television Centre.,11.8686,17
+en_025,Sri Lankan skipper Mahela Jayawardana says he and his team will not play a single match against Bermuda.,14.3931,30
+en_026,The British government has signed a deal with Argentina to identify the remains of soldiers buried in the Falkland Islands.,14.8467,32
+en_027,Farmers in Northern Ireland are reporting a strong export trade for beef.,11.9613,20
+en_028,A retired RAF veteran has been presented with a bottle of champagne at the National Memorial Arboretum.,13.487,28
+en_029,"Business leaders in north Wales should hold the feet of both the UK and Welsh government to the fire so they can secure the world class infrastructure it deserves, a business leader has said.",21.2063,44
+en_030,Northern Ireland's National Living Wage (NLW) policy could cost thousands of jobs by 2020.,12.8936,24
+en_031,A council has submitted a bid for £3.5m of lottery funding to restore an historic medieval town centre.,14.8012,31
+en_032,Gary Barlow says he's working with grime artists to create a new Children In Need single.,11.643,26
+en_033,Work has begun on a railway bridge in Oadby which will close for seven weeks.,17.4762,25
+en_034,"A man believed to have been held as a slave for more than 40 years has been taken away from his home, according to the Glasgow Labour Association (GLAA).",15.9313,41
+en_035,The Irish government has ended a blanket guarantee for the banking sector.,17.8896,20
+en_036,A woman who murdered her husband with a hammer has been told her conviction could be reduced to manslaughter.,14.0931,32
+en_037,It's been a year since the UK voted to leave the European Union.,16.0284,20
+en_038,"Guernsey's beaches have been rated as having poor bathing water, according to a survey.",10.1451,26
+en_039,"Hundreds of people have attended the funeral of Sandra Bland, a black woman arrested in the US state of Texas.",17.0446,31
+en_040,Japanese film company Toho has announced that it is to reboot the Godzilla franchise.,14.0703,20
+en_041,Harry Potter and the Deathly Hallows: Part 2 are to be honoured at this year's Bafta Film Awards.,13.0393,27
+en_042,"A ""sexual predator"" has been jailed for 12 years for sexually exploiting young girls at a shop.",11.9868,26
+en_043,A group representing farmers and wildlife has called on Defra to restore the Somerset Levels.,11.4639,25
+en_044,Councillors have agreed to cut services at two children's centres in Gloucestershire.,12.5727,22
+en_045,Scottish Mountain Rescue has secured a £1.2m boost from the Libor fines.,10.104,23
+en_046,A former Volkswagen boss has been charged with fraud over the diesel emissions scandal.,11.2261,19
+en_047,"A third bridge could be built on the Great Ouse Valley in Cambridgeshire, a mayor has said.",11.9743,26
+en_048,John Natzler has been appointed as the new chairman of the House of Commons.,11.5117,19
+en_049,"The number of new companies set up in Dundee has risen by almost 10% in the first three months of the year, according to new figures.",16.3285,36
+en_050,Archaeologists have found evidence of a Neolithic site in the Western Isles.,12.4649,21
+en_051,London's air quality is being monitored by scientists to help tackle the rising number of pollution spikes.,11.9058,29
+en_052,WHSmith has apologised after thousands of customers received personal details of their customers.,12.0312,21
+en_053,Four men have been arrested on suspicion of murder after a man was stabbed to death in Sheffield.,11.084,26
+en_054,"The leader of the Welsh Conservatives has said he is ""working tirelessly"" to ensure the party succeed on Thursday.",14.4719,29
+en_055,Staff at Morrisons have launched a legal claim against the company over the leak of their personal details.,12.7747,27
+en_056,A major runway maintenance project is to be carried out at Edinburgh Airport as it continues to grow.,12.5035,25
+en_057,Hundreds of children have taken part in a protest against plans to close an Essex library.,9.7988,24
+en_058,A deal has been reached to cut the amount of fish stocks in Guernsey.,11.6805,21
+en_059,Guernsey Water has reported a fall in annual profits for the first time in four years.,11.6649,23
+en_060,The first bridge over the River Clyde has been officially opened in Glasgow.,9.2113,19
+en_061,A police officer who died when a car crashed in his car has been named by his family.,11.6949,26
+en_062,Plans for a railway station near the Ricoh Arena in Coventry have been approved by the city council.,13.8393,27
+en_063,"Northern Ireland's economy grew by 0.9% in 2018, according to official figures.",13.0562,23
+en_064,A new production of a play written by former British gay rights activist John Orton has been opened in Leicester.,12.0408,31
+en_065,A short story written by a writer and writer has been named the winner of this year's Tony Jones Prize.,13.9517,30
+en_066,The third instalment of Madagascar has topped the US box office in its opening weekend.,17.0653,21
+en_067,"Blackpool councillors have said they are ""incredibly disappointed"" to find the lead act of Busted using foul language and obscenities during a performance.",21.2953,40
+en_068,Two children's book competitions have been announced.,8.5205,13
+en_069,"A ""unique and special"" nature reserve is to be closed after a ""critical point"" was reached during the coronavirus lockdown.",16.0181,33
+en_070,"A Conservative MP has said she is ""very pleased"" to see her daughter returning to frontline politics after being on maternity leave.",15.8245,33
+en_071,Norwegian businessman Tom Hagen has been arrested on suspicion of murdering his wife.,14.7382,22
+en_072,"A fragment of human skeletal remains has been recovered from the Spitfire X4583, archaeologists have said.",15.11,30
+en_073,The world's busiest international flight path between Singapore and Kuala Lumpur has been named as Singapore-Jakarta.,14.3829,27
+en_074,"A rare Australian gecko has hatched over the Atlantic Ocean, a business manager has said.",14.3263,22
+en_075,The Democratic Unionist Party has criticised the US vice-president for making a joke about Northern Ireland's First Minister Enda Kenny.,18.1839,34
+en_076,"A ""unique"" Harley-Davidson motorcycle has raised more than £200,000 at auction.",11.6692,22
+en_077,The chief executive of Japanese airbags manufacturer Takata is stepping down in a bid to tackle safety concerns.,12.1885,29
+en_078,The Isle of Man's annual Midsummer sitting has been cancelled due to the coronavirus pandemic.,9.1592,25
+en_079,"Consumer confidence in the UK economy grew at a slower rate in July, according to new data.",11.5651,29
+en_080,Disney's animated film Zootopia has topped the US box office for the second weekend in a row.,17.4999,27
+en_081,"A Canadian sniper has shot and killed a Taliban attacker from 2,600 metres from Toronto, Canada's military has confirmed.",14.7143,35
+en_082,Five men have been banned from entering areas of Walsall for three years.,12.4825,20
+en_083,"A ""much loved"" nurse has died after contracting Covid-19.",7.9075,17
+en_084,Two migrants who tried to reach the UK illegally have been rescued from a ferry.,15.6659,26
+en_085,Plans for a trust to run leisure services in Merthyr Tydfil have been unveiled.,11.1987,22
+en_086,Korea's prosecutors have charged the former chairman of Lotte Group for corporate crimes.,13.9312,25
+en_087,The future of Dundee Airport and the link to London has been secured with a new funding package.,13.0231,26
+en_088,"Former Cuban President Raul Castro has paid tribute to his former brother, Fidel, at a rally in the capital, Santiago.",14.9289,32
+en_089,A restaurant run by prisoners has been named one of the UK's most successful restaurants.,9.3853,23
+en_090,A new exhibition has been created to mark the anniversary of the worst weather in the UK.,13.6631,23
+en_091,Campaigners in Finland have stopped selling their own coffee during the country's general election.,10.007,24
+en_092,The last of Scotland's oldest steamships has arrived on the Clyde.,10.7134,20
+en_093,A former councillor has been fined for using a false signature on his election nomination paper.,15.876,27
+en_094,A man has appeared in court charged with the murder of 21-year-old Catherine Gowing.,12.7293,25
+en_095,A giant blue neon sculpture has been unveiled at the Bowes Museum in Bristol.,7.9654,21
+en_096,A hoard of Anglo Saxon coins found buried in a lead sheet has been given public support.,12.9937,25
+en_097,"The world's biggest brewer, SABMiller, has agreed a deal to buy Heineken and Carlsberg.",15.302,29
+en_098,The Cuban government has welcomed a request from the European Union to start talks with the EU.,10.0502,23
+en_099,The wife of a police officer who suffered serious brain injuries has asked the judge to respect his wishes and allow him to die.,15.2869,35
+en_100,Shares in the world's biggest financial markets have fallen sharply after a slump in growth in China.,12.2822,32
+en_101,A council has announced a £44m investment in adult social care services in Reading.,14.1576,21
+en_102,The only grower in Essex has planted thousands of saffron bulbs a year - the first in the county.,14.8069,32
+en_103,"Dundee's new Museum of Design is a ""big challenge"", according to its chief executive.",9.804,26
+en_104,"A woman who was sexually abused by her stepfather says a college ""let her down"".",12.5725,23
+en_105,"The Irish border could remain open if the UK government does not want to leave it open, Foreign Secretary Peter Rees-Mogg has said.",17.2049,38
+en_106,"The mother of a teenager who was stabbed to death has said she feels like ""a burden"" by the police.",12.8772,29
+en_107,Malta's armed forces say they have hijacked a migrant ship off the coast of Libya.,14.9292,26
+en_108,The Sri Lankan government says that talks between the government and the Tamil Tigers could begin immediately.,13.1947,27
+en_109,"Residents in Grimsby, Cleethorpes and Immingham areas are being asked to put out a large amount of waste as the council tries to clear the backlog.",21.8833,46
+en_110,"Belfast International Airport is to cut security lanes until mid-March, it has been announced.",11.8728,23
+en_111,A yellow weather warning has been issued for parts of Scotland following the arrival of Storm Bella.,12.173,24
+en_112,The sister of a paratrooper who died in police custody 13 years ago has called for an inquiry into his death.,14.6947,31
+en_113,Former Colombian President Ricardo Saca has been charged with fraud and money laundering.,12.2659,22
+en_114,A public consultation is to be held on plans to keep births limited to three Shropshire hospitals.,12.33,25
+en_115,"A three-year-old girl has been given a ""wake up call"" by her family after she shared pictures of her dropping litter.",14.9961,33
+en_116,"Lloyds Banking Group has reported a rise in half-year profits of £2.4bn, according to analysts.",15.4013,32
+en_117,A man has appeared in court accused of groping a woman while boarding an American Airlines flight.,12.1941,26
+en_118,A chemical clean-up is to be carried out after a nerve agent was used in the Salisbury spy attack.,14.2976,27
+en_119,"Drug users in Wrexham and Anglesey could be offered a ""life choice"" to take heroin, according to the leader of the Welsh Government.",15.0256,37
+en_120,Actor Terry Gillan is to play the world's first supermodel in a new film.,11.9064,23
+en_121,Diageo has reported a sharp fall in sales of its Scotch whisky and vodka divisions.,15.4076,25
+en_122,Workers at three hospitals in Mid Yorkshire have voted in favour of taking further industrial action.,9.0953,25
+en_123,"Poole County Council has said it is facing a ""dramatic squeeze"" after savings of £8.4m were cut.",13.8752,30
+en_124,Plans to allow low-risk offenders to be released on temporary licences in England and Wales have been dropped.,11.717,27
+en_125,A photographer has created a camera kit in the Forest of Dean to mark the reintroduction of wild boar.,10.0212,27
+en_126,Talks aimed at averting a 24-hour strike by ScotRail workers have failed.,12.4929,23
+en_127,Oil giant BP has unveiled plans for a new gas field in the North Sea.,7.2742,20
+en_128,Dame Monica Mason is to be honoured at this year's Olivier awards.,13.4037,21
+en_129,A police officer has been reunited with a snake who went missing in Ipswich.,8.8904,24
+en_130,The leader of the SNP has said Plaid Cymru can learn lessons from the party's experience of Scotland.,13.8024,29
+en_131,"Work to remove 60,000 tonnes of rubbish from a landslip on the M4 is to begin next month.",9.436,26
+en_132,"If you're looking for a shepherd on Snowdon, you might have been given the chance to work on the mountain.",14.4171,32
+en_133,Heavy rain and strong winds have left thousands of homes without power in the East Midlands.,13.5092,24
+en_134,"A cafe has been fined £6,400 for breaching coronavirus lockdown restrictions.",10.7065,23
+en_135,A Conservative MP has called for the HS2 high-speed rail project to be scrapped.,13.1937,22
+en_136,Adele has announced details of her UK tour dates for 14 April.,6.0498,17
+en_137,"Chinese President Xi Jinping has arrested a senior official over allegations of corruption, state media say.",8.1556,24
+en_138,Scientists say they have discovered a rare piece of sunstone that may have been used to navigate the Sun for centuries.,10.8758,31
+en_139,A teenager with a rare form of cerebral palsy has been named Young Sailor of the Year.,11.878,26
+en_140,Royal Mail workers are to be balloted on strike action in a dispute over pay and pensions.,8.9635,25
+en_141,"A man convicted of murdering his ex-girlfriend has said he is ""disbelief"" at the way he dealt with the case.",14.8282,31
+en_142,A man has been jailed for three years for murdering a teenager who was stabbed to death.,9.4879,24
+en_143,"The impact of becoming a victim of crime during the Christmas period is ""morally reprehensible"", police have said.",11.2438,28
+en_144,"A group of British tourists have been arrested in Cambodia, officials say.",13.1932,20
+en_145,"A charity which helps vulnerable young people in Somerset has said it is ""highly likely"" funding will be withdrawn.",12.9045,33
+en_146,NorthLink Ferries has announced it will no longer offer plastic drinking straws on board shops.,9.9895,25
+en_147,A canal lock has been replaced with a pair of lock gates.,11.5882,17
+en_148,The son of a man jailed for throwing acid has admitted illegally producing cannabis.,10.0738,24
+en_149,Thousands of people have taken part in the London Marathon.,12.201,15
+en_150,A council has announced plans to increase its tax by 2.2% in a bid to cut funding.,9.5771,25
+en_151,The Cardiff-Norwich passenger service has been cancelled because of a plane sitting dormant.,13.3949,25
+en_152,A man and his passenger have died after a car crashed into the Ambulance Service.,7.9428,22
+en_153,Theresa May's Brexit deal has been almost entirely out of reach.,14.1141,22
+en_154,The rate of avoidable deaths in Wales has fallen to its highest level in the UK.,13.7254,23
+en_155,A campaign has been launched to raise the cost of air fares on the Isle of Man.,12.2095,23
+en_156,The organisers of the Leicester marathon have said they are working to retrieve the first few runners' numbers.,10.393,30
+en_157,A woman has been jailed for attacking three dogs during a shift at work.,11.3672,22
+en_158,A yacht has been rescued after being stuck on a bank on the Kent coast.,9.3374,25
+en_159,Passengers at Naples International Airport have been told they could not breathe after a fire broke out overnight.,13.024,29
+en_160,"Children's safety in Leeds is ""making a huge difference"", inspectors have said.",12.31,23
+en_161,The National Crime Agency (NCA) is recruiting new officers to tackle organised crime.,12.2712,23
+en_162,"The Isle of Man's king scallop fishing industry has been accused of creating a ""race to fish"".",16.8586,29
+en_163,"A police station could be sold to the private sector, a campaign group has said.",10.2026,20
+en_164,A consortium led by Dell has rejected a bid to buy computer maker Dell.,12.042,21
+en_165,A woman has died after being hit by a car in Birmingham.,9.834,17
+en_166,"The world's biggest shoemaker, Dr Martens, has reported a record annual revenue of more than £1bn.",13.8368,33
+en_167,"Sir Tom Jones has denied condemning an e-mail which claimed he was playing ""hymns"" on his new album.",17.1565,35
+en_168,"The number of coronavirus cases in Jersey has risen by a third, according to official figures.",10.2751,25
+en_169,"More than 100 flights have been cancelled at Heathrow and City airports because of ""fog and low cloud"".",12.3061,27
+en_170,Israel has reopened two border crossings between Gaza and the Palestinian territory after a rocket attack.,13.9263,26
+en_171,A man has been arrested on suspicion of selling counterfeit Covid-19 antibody testing kits.,11.3174,23
+en_172,Parliamentary sittings on the Isle of Man are to be held virtually during the coronavirus lockdown.,9.8241,27
+en_173,The Environment Agency has said it failed to live up to the high standards of flooding in a Shropshire village.,12.7429,28
+en_174,Work has begun on a new flood protection hill in Somerset.,14.2633,17
+en_175,Plymouth's historic Civic Centre is to be transformed into a hotel.,8.8175,19
+en_176,NHS officials say they are planning to cut spending on expensive cancer drugs.,11.3887,23
+en_177,"A paedophile hunter who was found hanged in a prison cell was ""scared and frightened"", an inquest has heard.",16.8767,34
+en_178,Takeaway has struck a deal to buy food delivery firm Just Eat.com.,16.1461,20
+en_179,The redevelopment of Liverpool's Everyman theatre is to be extended for the first time.,8.3389,22
+en_180,"A helicopter which crashed off the coast of Aberdeenshire in October could have been damaged, according to experts.",15.9535,34
+en_181,The Isle of Man government has announced a scheme to subsidise the cost of community events.,8.68,23
+en_182,Thousands of people have taken part in a protest in China after their former head confessed to corruption.,14.4566,28
+en_183,Malaysian opposition leader Anwar Ibrahim has secured a majority of votes to become the next prime minister.,14.244,28
+en_184,The former director of the Polish National Opera (WNO) has been awarded a prestigious award for his work on operas.,14.8956,32
+en_185,"Giant pandas can communicate each other over very short distances, according to a new study.",12.579,26
+en_186,Work has started on a £20m transport interchange in Hartlepool.,10.2215,19
+en_187,First has launched a new fleet of electric buses in Bath.,12.6778,17
+en_188,A man who shone a laser pen at his police helicopter has been jailed.,8.9411,20
+en_189,Workers at Highlands and Islands Airports have voted to resume a 24-hour strike over pay.,10.1104,26
+en_190,Residents in St Albans are being asked to have their say on new council wards.,16.6645,25
+en_191,A sewage alert app has been launched to help beach users avoid pollution.,10.0507,20
+en_192,Work has begun on a multi-million pound redevelopment of Bristol's Eastgate Market.,14.1761,24
+en_193,Prime Minister David Cameron has urged Conservative MPs to attack Labour's policies.,11.9114,22
+en_194,Canadian Prime Minister Stephen Harper's chief of staff has resigned amid a row over an ethics cheque.,15.9318,31
+en_195,A female spider has been found in a shipping container in Fife.,7.6973,19
+en_196,A dean has been suspended from all offices within the Diocese of St Edmundsbury and Ipswich.,17.0006,28
+en_197,A councillor who called for Theresa May to be hanged in Facebook has resigned.,14.6491,23
+en_198,Detectives investigating the death of a man who was stabbed to death in east London have said they are committed to establish what happened to him.,16.2495,37
+en_199,The Isle of Man's Chief Pleas has said he will not sell a feudal fief to the Crown.,14.5167,29

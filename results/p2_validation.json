@@ -1,0 +1,63 @@
+{
+  "qwen_en": {
+    "rows": 200,
+    "mean_inference_time_s": 7.725,
+    "median_inference_time_s": 7.172,
+    "mean_output_tokens": 28.95,
+    "empty_summary_ids": [],
+    "at_token_limit_ids": [
+      "en_013"
+    ],
+    "gpu": "AMD Radeon Pro 5500M (Metal)",
+    "observed_driver_mem_gb": 6.021,
+    "peak_gpu_mem_gb": 6.021,
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "csv_sha256": "7f9324f437b0477ae5a077158f8b015743404c01e3773f501b6cc20adf44f2f2"
+  },
+  "qwen_id": {
+    "rows": 200,
+    "mean_inference_time_s": 14.887,
+    "median_inference_time_s": 14.548,
+    "mean_output_tokens": 44.67,
+    "empty_summary_ids": [],
+    "at_token_limit_ids": [
+      "id_113",
+      "id_148",
+      "id_149",
+      "id_150",
+      "id_192",
+      "id_199"
+    ],
+    "gpu": "AMD Radeon Pro 5500M (Metal)",
+    "observed_driver_mem_gb": 6.021,
+    "peak_gpu_mem_gb": 6.021,
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "csv_sha256": "800888a7c2c8449cf9af43c44d5f548ff4612e04e690fda2529b9afc6a0a5e3d"
+  },
+  "mt5_en": {
+    "rows": 200,
+    "mean_inference_time_s": 12.866,
+    "median_inference_time_s": 12.633,
+    "mean_output_tokens": 25.96,
+    "empty_summary_ids": [],
+    "at_token_limit_ids": [],
+    "gpu": "AMD Radeon Pro 5500M (PyTorch MPS)",
+    "observed_driver_mem_gb": 3.379,
+    "peak_gpu_mem_gb": 3.381,
+    "model_revision": "2437a524effdbadc327ced84595508f1e32025b3",
+    "csv_sha256": "c8026368bd3604656298e622a9f0a284e1764720b127d0e167d20af5edc31e28"
+  },
+  "mt5_id": {
+    "rows": 200,
+    "mean_inference_time_s": 10.929,
+    "median_inference_time_s": 10.336,
+    "mean_output_tokens": 29.85,
+    "empty_summary_ids": [],
+    "at_token_limit_ids": [],
+    "gpu": "AMD Radeon Pro 5500M (PyTorch MPS)",
+    "observed_driver_mem_gb": 3.384,
+    "peak_gpu_mem_gb": 3.386,
+    "model_revision": "2437a524effdbadc327ced84595508f1e32025b3",
+    "csv_sha256": "1352402e6ddd24fc8ec69cdc47739b5263204814917c2ec4d3865f77ae69a636"
+  }
+}
