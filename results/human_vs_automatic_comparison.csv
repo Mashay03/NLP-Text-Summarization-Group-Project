@@ -1,0 +1,7 @@
+model,lang,Samples,Faithfulness,Fluency,rougeL,bertscore_f1
+Gemma 3 zero-shot,en,25,3.9,4.94,18.836,89.042
+Gemma 3 zero-shot,id,25,4.34,4.92,21.913,90.059
+Qwen3 zero-shot,en,25,3.96,4.82,17.046,88.792
+Qwen3 zero-shot,id,25,4.08,4.94,20.299,89.725
+mT5-XLSum,en,25,4.02,4.96,30.73,91.473
+mT5-XLSum,id,25,3.62,4.94,33.262,92.006

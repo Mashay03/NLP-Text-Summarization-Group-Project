@@ -1,0 +1,7 @@
+model,lang,Faithfulness,Fluency,Samples
+Gemma3,en,3.9,4.94,25
+Gemma3,id,4.34,4.92,25
+Qwen3,en,3.96,4.82,25
+Qwen3,id,4.08,4.94,25
+mT5,en,4.02,4.96,25
+mT5,id,3.62,4.94,25
