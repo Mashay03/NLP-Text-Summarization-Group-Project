@@ -1,4 +1,3 @@
-```python
 """Gradio demo: English and Indonesian news summarisation."""
 
 import sys
@@ -132,4 +131,3 @@ with gr.Blocks(title="Cross-Lingual News Summariser") as demo:
 
 if __name__ == "__main__":
     demo.launch(share="--share" in sys.argv)
-```
