@@ -231,7 +231,7 @@ The combined results were:
 
 Exact inter-rater agreement was 49.3% for faithfulness and 89.3% for fluency.
 
-The reported averages are pooled results. They are not presented as model-specific scores because individual model identifiers could not be reliably matched to every reviewed summary.
+Run `python src/final_review.py` from the repository root to reproduce the tables from [the final review](results/human_review_final.csv). Each article ID and exact summary must match one model output. The script rejects ambiguous or missing matches. Human scores cover 25 articles per language per model. Automatic scores cover 200 per language per model. Other review sheets are intermediate files.
 
 ### Qualitative comparison
 
@@ -280,7 +280,7 @@ Several limitations affect the interpretation of the findings:
 1. The evaluation covers only 200 articles per language and may not represent all news topics and writing styles.
 2. The project focuses on English and Indonesian, so findings cannot automatically be generalised to other languages.
 3. ROUGE-L and BERTScore do not independently establish factual correctness.
-4. Human evaluation results are reported as pooled ratings rather than verified model-specific comparisons.
+4. The report pools ratings across models. Model-level averages use a smaller sample than the automatic evaluation.
 5. Computational measurements were collected under different execution environments, limiting direct hardware comparisons.
 6. The Gradio application did not successfully validate all model options, and further testing is required for Gemma 3 and two-shot prompting.
 

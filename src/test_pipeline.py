@@ -14,7 +14,7 @@ assert lead1("No full stop here") == "No full stop here"
 
 msgs = build_messages("ARTIKEL", "id", [{"text": "A", "summary": "B"}])
 assert [m["role"] for m in msgs] == ["user", "assistant", "user"]
-assert msgs[-1]["content"].startswith("Ringkaslah") and "ARTIKEL" in msgs[-1]["content"]
+assert msgs[-1]["content"].startswith("Ringkaskan") and "ARTIKEL" in msgs[-1]["content"]
 assert clean_output("Here is a summary:\nRain fell.\nMore text") == "Rain fell."
 assert clean_output("Ringkasan: Hujan turun.") == "Hujan turun."
 
