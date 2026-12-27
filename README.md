@@ -1,166 +1,308 @@
 # Cross-Lingual News Summarisation with Large Language Models
 
-KD04403 Natural Language Processing, Group Project (Semester 1 2026/2027)
+**KD04403 Natural Language Processing | Group Project | Semester 1, 2026/2027**  
 Faculty of Computing and Informatics, Universiti Malaysia Sabah
 
-We compare two instruction-tuned large language models, **Qwen3-4B-Instruct-2507** and **Gemma 3 4B IT**, on abstractive summarisation of English and Indonesian BBC news articles from the XL-Sum dataset. Both LLMs are used through prompting. A fine-tuned summarisation model (**mT5-XLSum**) and a **Lead-1** baseline act as reference points. We evaluate summary quality (ROUGE, BERTScore) and computational cost (inference time, generation speed, GPU memory).
+## Project Overview
 
-## Team
+This project investigates cross-lingual abstractive news summarisation using two instruction-tuned large language models (LLMs): **Qwen3-4B-Instruct-2507** and **Gemma 3 4B IT**.
+
+The models are evaluated on English and Indonesian BBC news articles from the XL-Sum dataset. Both LLMs use prompt-based summarisation, while a fine-tuned summarisation model (**mT5-XLSum**) and an extractive **Lead-1** baseline provide reference points for comparison.
+
+The project evaluates summary quality using ROUGE-L and BERTScore, alongside computational performance measurements such as inference time, generation speed and GPU memory usage. A human evaluation and a Gradio-based demonstration application are also included.
+
+## Team Members and Responsibilities
 
 | Role | Member | Responsibility |
 |---|---|---|
-| P1 | Mashay | Dataset, preprocessing, test sets, repository, Ch 1–2 |
-| P2 | _name_ | Qwen3-4B (+ mT5-XLSum baseline), Ch 3 (Qwen, mT5), Ch 5 |
-| P3 | _name_ | Gemma 3 4B (+ Lead-1 baseline), Ch 3 (Gemma), Ch 4 |
-| P4 | _name_ | Evaluation, demo app, Ch 6 |
+| P1 | Shamir | Dataset preparation, preprocessing, test sets, repository, Chapters 1–2 |
+| P2 | Alan | Qwen3 and mT5-XLSum experiments, Chapter 3 (Qwen3 and mT5), Chapter 5 |
+| P3 | Adib | Gemma 3 and Lead-1 experiments, Chapter 3 (Gemma), Chapter 4 |
+| P4 | Asran | Evaluation, human assessment, demonstration application, Chapter 6 |
 
 ## Models
 
-| Role | Model | Hugging Face ID | Size | Architecture | Approach |
-|---|---|---|---|---|---|
-| LLM A | Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | 4B | Dense decoder-only Transformer | Zero-/few-shot prompting |
-| LLM B | Gemma 3 4B IT | `google/gemma-3-4b-it` | 4B | Dense decoder-only Transformer | Zero-/few-shot prompting |
-| Fine-tuned baseline | mT5-XLSum | `csebuetnlp/mT5_multilingual_XLSum` | ~580M | Encoder–decoder Transformer | Fine-tuned on XL-Sum (no further training) |
-| Simple baseline | Lead-1 | n/a | n/a | n/a | First sentence of the article |
+| Role | Model | Hugging Face ID | Size | Approach |
+|---|---|---|---|---|
+| LLM A | Qwen3-4B-Instruct-2507 | `Qwen/Qwen3-4B-Instruct-2507` | 4B | Zero-shot prompting |
+| LLM B | Gemma 3 4B IT | `google/gemma-3-4b-it` | 4B | Zero-shot prompting |
+| Fine-tuned baseline | mT5-XLSum | `csebuetnlp/mT5_multilingual_XLSum` | ~580M | Previously fine-tuned on XL-Sum |
+| Extractive baseline | Lead-1 | Not applicable | Not applicable | First sentence extraction |
 
-Why these LLMs: both are open-weight, about 4B parameters (so they fit a free Colab T4 GPU in 16-bit precision), instruction-tuned and multilingual with Indonesian support. Using the same size from two different developers keeps the comparison fair. Full justification is in Chapter 3 of the report.
+The two LLMs were selected because they are open-weight, instruction-tuned models with multilingual capabilities, including Indonesian support. Their similar parameter sizes provide a useful basis for comparison, although differences in architecture and execution environments remain relevant.
 
-## Repository structure
+## Repository Structure
 
-```
-xlsum-summarisation/
+```text
+NLP-Text-Summarization-Group-Project/
 ├── data/
-│   ├── raw/                 # downloaded archives (git-ignored)
-│   └── processed/           # fixed test sets + statistics (committed)
+│   ├── raw/
+│   └── processed/
 │       ├── en_test_200.csv
 │       ├── id_test_200.csv
 │       ├── dataset_stats.json
 │       └── figures/
 ├── src/
-│   ├── prepare_data.py      # P1: download, clean, filter, sample
-│   ├── prompts.py           # P2, P3: prompt shared by both LLMs
-│   ├── models.py            # P2, P3: loading and generation for every model
-│   ├── run_model.py         # P2, P3: run qwen, gemma, mt5 or lead1 on the test sets
-│   ├── fewshot.py           # P2, P3: 2 examples per language from the validation split
-│   ├── evaluate.py          # P4: ROUGE, BERTScore, timing tables, charts
-│   ├── human_review.py      # P4: blind rating sheet and scores
-│   └── test_pipeline.py     # quick self-check, no downloads
-├── app/app.py               # P4: Gradio demo
-├── notebooks/               # P1 data preparation; P2-P4 experiments and demo
-├── results/                 # model outputs and metric tables
+│   ├── prepare_data.py
+│   ├── prompts.py
+│   ├── models.py
+│   ├── run_model.py
+│   ├── fewshot.py
+│   ├── evaluate.py
+│   ├── human_review.py
+│   └── test_pipeline.py
+├── app/
+│   └── app.py
+├── notebooks/
+├── results/
 ├── requirements.txt
 └── README.md
 ```
 
-## Setup
-
-All work runs on **Google Colab (free tier)**. No local GPU is needed.
-
-| Step | Runtime |
-|---|---|
-| Data preparation (`prepare_data.py`) | CPU |
-| Lead-1 baseline, evaluation | CPU |
-| Qwen, Gemma, mT5 summaries | **T4 GPU** (*Runtime → Change runtime type*) |
-
-```python
-!git clone https://github.com/<user>/xlsum-summarisation.git
-%cd xlsum-summarisation
-!pip install -q -U "transformers>=4.51" accelerate sentencepiece protobuf pandas
-# then Runtime → Restart session once, before loading any model
-```
-
-### Hugging Face access (needed for Gemma)
-
-Gemma is a gated model. Each member running it must:
-
-1. Create a free Hugging Face account.
-2. Open https://huggingface.co/google/gemma-3-4b-it and accept the licence.
-3. Create a **read** access token (*Settings → Access Tokens*).
-4. In Colab, add it under the 🔑 **Secrets** panel as `HF_TOKEN` and enable notebook access. Never paste the token into a cell.
-
-Qwen and mT5 are not gated, but setting `HF_TOKEN` also speeds up downloads.
-
-### Loading the LLMs on a T4
-
-- Both LLMs run in **bfloat16**. Gemma 3 can overflow in float16 and give empty or garbled text. The T4 only emulates bfloat16, so it is slower, but both LLMs are affected alike and memory use is the same.
-- Each 4B model needs roughly 8–9 GB of GPU memory.
-- Use **Qwen3-4B-Instruct-2507**, not plain `Qwen3-4B`: the plain version prints its reasoning before answering.
-
 ## Dataset
 
-**XL-Sum v2.0** (Hasan et al., 2021). Professionally written article–summary pairs from BBC News in 45 languages. We use the English and Indonesian subsets.
+The project uses **XL-Sum v2.0** (Hasan et al., 2021), a multilingual abstractive summarisation dataset containing professionally written news articles and reference summaries across 44 languages.
 
-- Source: https://huggingface.co/datasets/csebuetnlp/xlsum
-- Licence: CC BY-NC-SA 4.0 (non-commercial, academic use)
-- Malay is not included in XL-Sum because BBC has no Malay-language service. Indonesian is the closest well-resourced language with human-written reference summaries.
+Dataset source:  
+https://huggingface.co/datasets/csebuetnlp/xlsum
 
-The raw data is not stored in this repository. `prepare_data.py` downloads it directly from Hugging Face.
+The English and Indonesian subsets were selected for this project.
 
-### Building the test sets
+### Dataset preparation
 
-```bash
-python src/prepare_data.py
-```
+The test datasets were prepared using the following process:
 
-Steps:
+1. Download the official English and Indonesian XL-Sum datasets.
+2. Load the official test splits.
+3. Clean article text by removing URLs, normalising whitespace and removing empty or duplicate records.
+4. Filter articles to retain those between 100 and 700 words.
+5. Apply an input-length constraint of 512 mT5 tokens to maintain consistent article input across models.
+6. Randomly select 200 articles per language using seed 42.
 
-1. Download `english_XLSum_v2.0.tar.bz2` and `indonesian_XLSum_v2.0.tar.bz2` and load the official **test** split.
-2. Clean the text: remove URLs, normalise whitespace, drop empty rows and duplicate articles.
-3. Filter by length: keep articles of 100–700 words that fit within **512 mT5 tokens**. mT5 has the smallest input window of the three models, so all models receive the same untruncated text.
-4. Draw a fixed random sample of **200 articles per language** (seed 42).
-5. Write the test sets, statistics and figures to `data/processed/`.
+### Dataset statistics
 
-| | English | Indonesian |
-|---|---|---|
+| Dataset stage | English | Indonesian |
+|---|---:|---:|
 | Official test split | 11,535 | 4,780 |
-| After 100–700 word filter | 9,604 | 4,183 |
-| After ≤ 512-token filter | 5,115 | 2,672 |
+| After word-length filtering | 9,604 | 4,183 |
+| After token-length filtering | 5,115 | 2,672 |
 | Final test sample | 200 | 200 |
 
-If the Hugging Face tokenizer fails to load (a known protobuf version clash on Colab), the script falls back to reading mT5's `spiece.model` with `sentencepiece`. The token counts are the same.
+The final evaluation dataset contains 400 articles: 200 English and 200 Indonesian.
 
-## Running the experiments
+The test sets are fixed to ensure that all models are evaluated using the same articles.
 
-Open `notebooks/P2_P4_experiments.ipynb` in Colab, or run from the repository root:
+## Experimental Setup
+
+The project uses Python, Hugging Face Transformers, PyTorch and Google Colab for model execution and experimentation.
+
+The computational environment varied across experiments. Some model experiments were conducted using local hardware, while the Gradio demonstration was tested using a Google Colab Tesla T4 GPU. Therefore, inference-time measurements should be interpreted in the context of their respective execution environments.
+
+### Hugging Face access
+
+Gemma 3 is a gated model. Members running Gemma must:
+
+1. Create a Hugging Face account.
+2. Visit https://huggingface.co/google/gemma-3-4b-it.
+3. Accept the model licence.
+4. Generate a read-access token.
+5. Configure the token securely in the execution environment.
+
+Qwen3 and mT5-XLSum do not require gated model access.
+
+### Installation
+
+Clone the repository:
 
 ```bash
-python src/fewshot.py                    # once, before any 2-shot run
-python src/run_model.py --model qwen     # also: gemma, mt5, lead1
+git clone https://github.com/Mashay03/NLP-Text-Summarization-Group-Project.git
+cd NLP-Text-Summarization-Group-Project
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+For Google Colab, select a GPU runtime when running experiments that require GPU acceleration.
+
+## Running the Experiments
+
+The following commands represent the project experiment workflow:
+
+```bash
+# Prepare the datasets
+python src/prepare_data.py
+
+# Prepare two-shot examples
+python src/fewshot.py
+
+# Run individual models
+python src/run_model.py --model lead1
+python src/run_model.py --model mt5
+python src/run_model.py --model qwen
+python src/run_model.py --model gemma
+
+# Run two-shot experiments where supported
 python src/run_model.py --model qwen --shots 2
+python src/run_model.py --model gemma --shots 2
+
+# Generate evaluation results
 python src/evaluate.py
+
+# Prepare the human evaluation sheet
 python src/human_review.py make
+
+# Launch the Gradio application
 python app/app.py
 ```
 
-An interrupted run continues when the same command is run again.
+An interrupted experiment can be resumed using the same command, subject to the script's existing output and checkpoint handling.
 
-## Shared conventions (all members)
+## Shared Experimental Conventions
 
-- **Never re-sample the test sets.** Every model reads `data/processed/{en,id}_test_200.csv`.
-- Each model script writes `results/<model>_<lang>.csv`, e.g. `results/qwen_en.csv`, with the columns
-  `sample_id, generated_summary, inference_time_s, output_tokens`. Two-shot runs are named `qwen_2shot` and `gemma_2shot`.
-- `sample_id` (e.g. `en_007`, `id_142`) is the key P4 uses to join outputs across models.
-- **Same prompt for both LLMs.** It is stored in `src/prompts.py` and must not change once full runs start. Zero-shot prompts:
-  - English: `Summarise the following news article in one sentence of about 20 words.\n\nArticle: {text}\n\nSummary:`
-  - Indonesian: `Ringkaslah artikel berita berikut dalam satu kalimat, sekitar 20 kata.\n\nArtikel: {text}\n\nRingkasan:`
-- **Same generation settings for both LLMs**: greedy decoding (`do_sample=False`) and the same `max_new_tokens` (e.g. 64).
-- Strip any preamble such as "Here is a summary:" before saving.
-- Record hardware with `nvidia-smi` and `free -h`, and peak GPU memory with `torch.cuda.max_memory_allocated()`.
-- `run_model.py` saves after every article. Free Colab disconnects after about 90 idle minutes.
+The project follows these conventions to maintain consistency:
 
-## Known issues
+- All models use the same fixed English and Indonesian test datasets.
+- The `sample_id` column is used to match articles and generated summaries across models.
+- Both prompted LLMs use the shared prompt templates in `src/prompts.py`.
+- Greedy decoding is used for the main zero-shot experiments.
+- Generated summaries are stored with their corresponding sample identifiers.
+- Model outputs and evaluation results are stored in the `results/` directory.
 
-- **protobuf clash on Colab:** loading a tokenizer can fail with "incompatible Protobuf Gencode/Runtime versions". Fix: `pip install -U protobuf`, then *Runtime → Restart session*.
-- **`KeyError: 'qwen3'`:** transformers is older than 4.51. Upgrade and restart the session.
-- **"Cannot connect to GPU backend":** the free daily GPU quota is used up. Wait, or run from another member's Google account.
+The main zero-shot prompts are:
 
-## AI usage
+**English**
 
-Generative AI (Claude) assisted with writing `prepare_data.py` and drafting this README. All outputs were run, checked and verified by the team. Claude Code also wrote the first version of the scripts in `src/` listed for P2–P4, `app/app.py` and the experiments notebook, which the team still has to review and run. The full declaration is in Chapter 7 of the report.
+```text
+Summarise the following news article in one sentence of about 20 words.
+
+Article: {text}
+
+Summary:
+```
+
+**Indonesian**
+
+```text
+Ringkaslah artikel berita berikut dalam satu kalimat, sekitar 20 kata.
+
+Artikel: {text}
+
+Ringkasan:
+```
+
+## Evaluation Methodology
+
+Evaluation was conducted using automatic metrics, human assessment, qualitative comparison and computational performance measurements.
+
+### Automatic evaluation
+
+The project uses:
+
+- **ROUGE-L:** Measures longest common subsequence-based overlap between generated and reference summaries.
+- **BERTScore F1:** Measures semantic similarity using contextual token representations.
+
+### Automatic evaluation results
+
+| Model | English ROUGE-L | English BERTScore F1 | Indonesian ROUGE-L | Indonesian BERTScore F1 |
+|---|---:|---:|---:|---:|
+| Lead-1 | 13.260 | 87.239 | 17.938 | 89.027 |
+| mT5-XLSum | 30.730 | 91.473 | 33.262 | 92.006 |
+| Qwen3 4B | 17.046 | 88.792 | 20.299 | 89.725 |
+| Gemma 3 4B | 18.836 | 89.042 | 21.913 | 90.059 |
+
+The results indicate that mT5-XLSum achieved the highest ROUGE-L and BERTScore F1 results in both languages. Among the prompted LLMs, Gemma 3 4B achieved slightly higher scores than Qwen3 4B. Both LLMs outperformed the Lead-1 baseline.
+
+### Human evaluation
+
+Human assessment was conducted using two reviewers who rated generated summaries on:
+
+- Faithfulness, using a scale from 1 to 5.
+- Fluency, using a scale from 1 to 5.
+
+The combined results were:
+
+| Evaluation dimension | Mean score |
+|---|---:|
+| Faithfulness | 3.99 / 5 |
+| Fluency | 4.92 / 5 |
+
+Exact inter-rater agreement was 49.3% for faithfulness and 89.3% for fluency.
+
+The reported averages are pooled results. They are not presented as model-specific scores because individual model identifiers could not be reliably matched to every reviewed summary.
+
+### Qualitative comparison
+
+Selected English and Indonesian examples were examined to compare reference summaries with the outputs from Lead-1, mT5-XLSum, Qwen3 4B and Gemma 3 4B.
+
+The analysis focused on information preservation, omission of important details, factual consistency and readability.
+
+### Computational performance
+
+Inference time was measured to examine the computational cost of generating summaries. The results showed differences between models and languages.
+
+Gemma 3 recorded the lowest average inference time in the displayed experiments. However, computational comparisons should be interpreted cautiously because the models were not all tested under identical hardware and software configurations.
+
+## Gradio Demonstration
+
+A Gradio-based application was developed to provide an interactive interface for the summarisation system.
+
+The application includes:
+
+- Article text input.
+- English and Indonesian language selection.
+- Lead-1, mT5-XLSum, Qwen3 4B and Gemma 3 4B model options.
+- A two-shot prompting option for Qwen3 and Gemma 3.
+- Generated summary display.
+- Execution details where available.
+
+### Demonstration testing status
+
+| Model / Feature | Status |
+|---|---|
+| Lead-1 | Successfully tested |
+| Qwen3 4B | Successfully generated an English summary |
+| mT5-XLSum | Error encountered during testing |
+| Gemma 3 4B | Error encountered during testing |
+| Indonesian demonstration | Further validation required |
+| Two-shot prompting | Not fully validated |
+
+During the successful Qwen3 demonstration, the application recorded an inference time of 9.3 seconds, a generation speed of 2.1 tokens per second and peak GPU memory usage of 8.1 GB for the tested input.
+
+The application is therefore presented as a prototype with partially validated model integration, rather than a fully validated deployment of all four models.
+
+## Limitations
+
+Several limitations affect the interpretation of the findings:
+
+1. The evaluation covers only 200 articles per language and may not represent all news topics and writing styles.
+2. The project focuses on English and Indonesian, so findings cannot automatically be generalised to other languages.
+3. ROUGE-L and BERTScore do not independently establish factual correctness.
+4. Human evaluation results are reported as pooled ratings rather than verified model-specific comparisons.
+5. Computational measurements were collected under different execution environments, limiting direct hardware comparisons.
+6. The Gradio application did not successfully validate all model options, and further testing is required for Gemma 3 and two-shot prompting.
+
+## Known Issues
+
+- Gemma 3 4B returned an error during Gradio demonstration testing.
+- mT5-XLSum also encountered an error during the recorded Gradio test.
+- Indonesian application testing and two-shot prompting require further validation.
+- Hardware differences limit direct comparison of computational performance.
+
+## AI Usage Declaration
+
+Generative AI tools assisted with the development of parts of the project code and documentation, including the initial versions of data preparation scripts, model execution scripts, the experiments notebook, the Gradio application and this README.
+
+The project team remains responsible for reviewing, testing and verifying the code, experimental outputs and written findings. Further details of AI usage are provided in Chapter 7 of the project report.
 
 ## References
 
-- Hasan, T., Bhattacharjee, A., Islam, M. S., Mubasshir, K., Li, Y.-F., Kang, Y.-B., Rahman, M. S., & Shahriyar, R. (2021). XL-Sum: Large-scale multilingual abstractive summarization for 44 languages. In *Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021* (pp. 4693–4703).
-- Gemma Team (2025). Gemma 3 technical report. arXiv:2503.19786.
-- Qwen Team (2025). Qwen3 technical report. arXiv:2505.09388.
-- Xue, L., Constant, N., Roberts, A., Kale, M., Al-Rfou, R., Siddhant, A., Barua, A., & Raffel, C. (2021). mT5: A massively multilingual pre-trained text-to-text transformer. In *Proceedings of NAACL-HLT 2021* (pp. 483–498).
+Gemma Team. (2025). *Gemma 3 technical report*. arXiv:2503.19786. https://arxiv.org/abs/2503.19786
+
+Hasan, T., Bhattacharjee, A., Islam, M. S., Mubasshir, K., Li, Y.-F., Kang, Y.-B., Rahman, M. S., & Shahriyar, R. (2021). XL-Sum: Large-scale multilingual abstractive summarization for 44 languages. In *Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021* (pp. 4693–4703).
+
+Qwen Team. (2025). *Qwen3 technical report*. arXiv:2505.09388. https://arxiv.org/abs/2505.09388
+
+Xue, L., Constant, N., Roberts, A., Kale, M., Al-Rfou, R., Siddhant, A., Barua, A., & Raffel, C. (2021). mT5: A massively multilingual pre-trained text-to-text transformer. In *Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies* (pp. 483–498).
