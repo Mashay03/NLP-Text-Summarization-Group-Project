@@ -4,7 +4,7 @@
   "shots": 0,
   "gpu": "Tesla T4",
   "peak_gpu_mem_gb": 8.74,
-  "model_load_s": 41.9,
+  "model_load_s": 202.3,
   "mean_input_tokens": 336.8,
   "settings": {
     "max_new_tokens": 64,
