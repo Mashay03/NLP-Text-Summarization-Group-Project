@@ -186,7 +186,7 @@ Summary:
 **Indonesian**
 
 ```text
-Ringkaslah artikel berita berikut dalam satu kalimat, sekitar 20 kata.
+Ringkaskan artikel berita berikut dalam satu kalimat, sekitar 20 kata.
 
 Artikel: {text}
 
